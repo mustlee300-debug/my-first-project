@@ -78,7 +78,7 @@ def classify(red_hits, blue_hit):
     if blue_hit: return 5
     return None
 
-def run_seed(draws, seed, model, start_idx=WINDOW):
+def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
     result = {"ge3":0, "ge4":0, "ge5":0, "ge6":0, "blue":0,
               "prizes":[0]*6, "tickets":0}
     for target_idx in range(start_idx, len(draws)):
@@ -122,13 +122,33 @@ def main():
     draws = read_draws(DATA)
     assert len(draws) == 2108, f"Expected 2108 rows, got {len(draws)}"
     assert draws[0]["issue"] == "2013001" and draws[-1]["issue"] == "2026150"
+    start_idx = WINDOW if START_ISSUE is None else next(
+        (i for i, draw in enumerate(draws) if draw["issue"] == START_ISSUE), None)
+    assert start_idx is not None and start_idx >= WINDOW, (
+        f"START_ISSUE must exist and have at least {WINDOW} prior draws")
     seeds = [BASE_SEED+i*SEED_STEP for i in range(N_SEEDS)]
-    for model in ("A", "B", "R"):
-        values = [run_seed(draws, seed, model) for seed in seeds]
-        print(model, summarize(values))
-    print("targets", len(draws)-WINDOW, "tickets_per_seed_model",
-          (len(draws)-WINDOW)*TICKETS_PER_DRAW,
-          "cost_per_seed_model", (len(draws)-WINDOW)*TICKETS_PER_DRAW*2)
+    detail_path = sys.argv[3] if len(sys.argv) > 3 else None
+    detail_file = open(detail_path, "w", newline="", encoding="utf-8") if detail_path else None
+    detail_writer = csv.DictWriter(detail_file, fieldnames=[
+        "issue", "actual", "model", "seed", "tickets_14", "ge3", "ge4",
+        "ge5", "ge6", "blue_hits", "prize1", "prize2", "prize3",
+        "prize4", "prize5", "prize6"]) if detail_file else None
+    if detail_writer: detail_writer.writeheader()
+    try:
+        for model in ("A", "B", "R"):
+            values = []
+            for seed_idx, seed in enumerate(seeds):
+                writer = detail_writer if seed_idx == 0 else None
+                values.append(run_seed(draws, seed, model, start_idx, writer))
+            print(model, summarize(values))
+    finally:
+        if detail_file: detail_file.close()
+    targets = len(draws)-start_idx
+    print("start_issue", draws[start_idx]["issue"], "end_issue", draws[-1]["issue"])
+    print("targets", targets, "tickets_per_seed_model", targets*TICKETS_PER_DRAW,
+          "cost_per_seed_model", targets*TICKETS_PER_DRAW*2)
+    if detail_path:
+        print("detail_csv", detail_path, "rows", targets*3, "seed", seeds[0])
 
 if __name__ == "__main__":
     main()
