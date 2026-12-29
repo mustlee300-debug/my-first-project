@@ -4,6 +4,7 @@ import csv, math, sys
 from collections import defaultdict
 
 DATA = sys.argv[1] if len(sys.argv) > 1 else "ssq_research/ssq_2013_2026.csv"
+START_ISSUE = sys.argv[2] if len(sys.argv) > 2 else None
 N_SEEDS = 100
 WINDOW = 100
 TICKETS_PER_DRAW = 14
@@ -77,10 +78,10 @@ def classify(red_hits, blue_hit):
     if blue_hit: return 5
     return None
 
-def run_seed(draws, seed, model):
+def run_seed(draws, seed, model, start_idx=WINDOW):
     result = {"ge3":0, "ge4":0, "ge5":0, "ge6":0, "blue":0,
               "prizes":[0]*6, "tickets":0}
-    for target_idx in range(WINDOW, len(draws)):
+    for target_idx in range(start_idx, len(draws)):
         history = draws[target_idx-WINDOW:target_idx]
         target = draws[target_idx]
         reds, blues = candidate_pools(history, model)
