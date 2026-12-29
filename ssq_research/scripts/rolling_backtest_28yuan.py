@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Reproducible walk-forward SSQ backtest. Python standard library only."""
+import csv, math, sys
+from collections import defaultdict
+
+DATA = sys.argv[1] if len(sys.argv) > 1 else "ssq_research/ssq_2013_2026.csv"
+N_SEEDS = 100
+WINDOW = 100
+TICKETS_PER_DRAW = 14
+BASE_SEED = 20261230
+SEED_STEP = 7919
+MODEL_OFFSET = {"A": 11, "B": 23, "R": 37}
+
+class Mulberry32:
+    # Same 32-bit PRNG and Fisher-Yates sampling used for the recorded run.
+    def __init__(self, seed): self.state = seed & 0xffffffff
+    def random(self):
+        self.state = (self.state + 0x6D2B79F5) & 0xffffffff
+        t = self.state
+        t = ((t ^ (t >> 15)) * (t | 1)) & 0xffffffff
+        t ^= (t + (((t ^ (t >> 7)) * (t | 61)) & 0xffffffff)) & 0xffffffff
+        t &= 0xffffffff
+        t ^= t >> 14
+        return (t & 0xffffffff) / 4294967296
+    def sample(self, values, n):
+        a = list(values)
+        for i in range(len(a)-1, 0, -1):
+            j = int(self.random() * (i+1))
+            a[i], a[j] = a[j], a[i]
+        return a[:n]
+
+def read_draws(path):
+    with open(path, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    draws = []
+    for row in rows:
+        draws.append({
+            "issue": row["issue"],
+            "red": [int(row[f"red{i}"]) for i in range(1, 7)],
+            "blue": int(row["blue"]),
+        })
+    return draws
+
+def candidate_pools(history, model):
+    rf, bf = [0]*34, [0]*17
+    last_r, last_b = [-1]*34, [-1]*17
+    for idx, draw in enumerate(history):
+        for n in draw["red"]:
+            rf[n] += 1
+            last_r[n] = idx
+        bf[draw["blue"]] += 1
+        last_b[draw["blue"]] = idx
+    reds, blues = list(range(1, 34)), list(range(1, 17))
+    if model == "R":
+        return reds, blues
+    if model == "A":
+        reds.sort(key=lambda n: (-rf[n], n))
+        blues.sort(key=lambda n: (-bf[n], n))
+    else:
+        rmax, bmax = max(rf), max(bf)
+        def rscore(n):
+            omission = 1.0 if last_r[n] < 0 else (99-last_r[n])/99
+            return .65*rf[n]/rmax + .35*omission
+        def bscore(n):
+            omission = 1.0 if last_b[n] < 0 else (99-last_b[n])/99
+            return .65*bf[n]/bmax + .35*omission
+        reds.sort(key=lambda n: (-rscore(n), n))
+        blues.sort(key=lambda n: (-bscore(n), n))
+    return reds[:14], blues[:8]
+
+def classify(red_hits, blue_hit):
+    # Index order: first through sixth prize.
+    if red_hits == 6: return 0 if blue_hit else 1
+    if red_hits == 5: return 2 if blue_hit else 3
+    if red_hits == 4: return 3 if blue_hit else 4
+    if red_hits == 3 and blue_hit: return 4
+    if blue_hit: return 5
+    return None
+
+def run_seed(draws, seed, model):
+    result = {"ge3":0, "ge4":0, "ge5":0, "ge6":0, "blue":0,
+              "prizes":[0]*6, "tickets":0}
+    for target_idx in range(WINDOW, len(draws)):
+        history = draws[target_idx-WINDOW:target_idx]
+        target = draws[target_idx]
+        reds, blues = candidate_pools(history, model)
+        rng = Mulberry32((seed*1000003 + target_idx*9176 +
+                          MODEL_OFFSET[model]) & 0xffffffff)
+        seen = set()
+        while len(seen) < TICKETS_PER_DRAW:
+            red = sorted(rng.sample(reds, 6))
+            blue = blues[int(rng.random()*len(blues))]
+            key = (tuple(red), blue)
+            if key in seen: continue
+            seen.add(key)
+            hits = sum(n in target["red"] for n in red)
+            blue_hit = blue == target["blue"]
+            result["tickets"] += 1
+            result["ge3"] += hits >= 3
+            result["ge4"] += hits >= 4
+            result["ge5"] += hits >= 5
+            result["ge6"] += hits == 6
+            result["blue"] += blue_hit
+            tier = classify(hits, blue_hit)
+            if tier is not None: result["prizes"][tier] += 1
+    return result
+
+def summarize(values):
+    keys = ("ge3", "ge4", "ge5", "ge6", "blue", "tickets")
+    out = {}
+    for key in keys:
+        xs = [v[key] for v in values]
+        mean = sum(xs)/len(xs)
+        sd = math.sqrt(sum((x-mean)**2 for x in xs)/(len(xs)-1))
+        out[key] = (round(mean, 2), round(sd, 2))
+    out["prizes"] = [round(sum(v["prizes"][i] for v in values)/len(values), 2)
+                     for i in range(6)]
+    return out
+
+def main():
+    draws = read_draws(DATA)
+    assert len(draws) == 2108, f"Expected 2108 rows, got {len(draws)}"
+    assert draws[0]["issue"] == "2013001" and draws[-1]["issue"] == "2026150"
+    seeds = [BASE_SEED+i*SEED_STEP for i in range(N_SEEDS)]
+    for model in ("A", "B", "R"):
+        values = [run_seed(draws, seed, model) for seed in seeds]
+        print(model, summarize(values))
+    print("targets", len(draws)-WINDOW, "tickets_per_seed_model",
+          (len(draws)-WINDOW)*TICKETS_PER_DRAW,
+          "cost_per_seed_model", (len(draws)-WINDOW)*TICKETS_PER_DRAW*2)
+
+if __name__ == "__main__":
+    main()
