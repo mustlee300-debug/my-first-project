@@ -15,8 +15,8 @@
 - 2013年第二批（2013008—2013027）：20期全部与广西福彩官网往期开奖列表逐项一致（期号、日期、红球、蓝球）。
 - 2013年第三批（2013028—2013047）：20期全部与广西福彩官网往期开奖列表逐项一致（期号、日期、红球、蓝球）。
 - 2013年第四批（2013048—2013067）：20期全部与广西福彩官网往期开奖列表逐项一致（期号、日期、红球、蓝球）。
-- 已完成官方交叉核验：947期（上海福彩最近30期 + 广西福彩2013全年154期 + 广西福彩2014全年152期 + 广西福彩2015全年154期 + 广西福彩2016年152期 + 广西福彩2017全年154期 + 广西福彩2018年151期），已核记录差异0。
-- 尚未与官方来源逐期交叉核对：1,161期（2018年2期待补及2019—2026年待核记录）。2016年2016148期、2018年2018041期和2018081期未在可访问的广西福彩官方历史列表中找到，已按规则跳过并单独标记，不计入官方核验数。因此本数据集目前**不能标注为2013—2026全量官方核验通过**。
+- 已完成官方交叉核验：1,231期（上海福彩最近30期 + 广西福彩2013全年154期 + 广西福彩2014全年152期 + 广西福彩2015全年154期 + 广西福彩2016年152期 + 广西福彩2017全年154期 + 广西福彩2018年151期 + 广西福彩2019年150期 + 广西福彩2020全年134期），已核记录差异0。
+- 尚未与官方来源逐期交叉核对：877期（2019年1期待补及2021—2026年待核记录）。2016年2016148期、2018年2018041/2018081期、2019年2019128期未在可访问的广西福彩官方历史列表中找到，已按规则跳过并单独标记，不计入官方核验数。因此本数据集目前**不能标注为2013—2026全量官方核验通过**。
 
 ## 2013年首批核验明细
 
@@ -540,4 +540,42 @@ https://www.gxfcw.com/wdwj/ssqkjgg.asp?Page=40
 - https://www.gxcaipiao.com.cn/notice/list/ssq/62.html
 - https://www.gxcaipiao.com.cn/notice/list/ssq/61.html
 - https://www.gxcaipiao.com.cn/notice/list/ssq/60.html
+
+
+
+## 2019年官方历史档案核验
+
+官方来源：广西福彩官网双色球往期开奖分页第52—60页。逐项比较期号、开奖日期、6个红球及蓝球。
+
+- 已核对期号：2019001—2019127、2019129—2019151，共150期；全部与CSV一致，日期、红球、蓝球均无差异。
+- **跳过记录：2019128**。官方分页在2019127与2019129之间缺少该期，精确检索未找到可核实的官方单期开奖记录，按规则跳过并保留待补标记。
+- 2019年官方核验：150/151期。
+
+官方页面：
+- https://www.gxcaipiao.com.cn/notice/list/ssq/60.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/59.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/58.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/57.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/56.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/55.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/54.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/53.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/52.html
+
+## 2020年官方历史档案核验（全年完成）
+
+官方来源：广西福彩官网双色球往期开奖分页第46—52页。逐项比较期号、开奖日期、6个红球及蓝球。
+
+- 已核对2020001—2020134，共134期；全部与CSV一致，日期、红球、蓝球均无差异。
+- 2020年官方核验：134/134期。
+- 全库累计：1,231/2,108期；尚待核验：877期。
+
+官方页面：
+- https://www.gxcaipiao.com.cn/notice/list/ssq/52.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/51.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/50.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/49.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/48.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/47.html
+- https://www.gxcaipiao.com.cn/notice/list/ssq/46.html
 
