@@ -88,6 +88,9 @@ def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
         rng = Mulberry32((seed*1000003 + target_idx*9176 +
                           MODEL_OFFSET[model]) & 0xffffffff)
         seen = set()
+        ticket_notes = []
+        prize_counts = [0]*6
+        draw_ge3 = draw_ge4 = draw_ge5 = draw_ge6 = draw_blue = 0
         while len(seen) < TICKETS_PER_DRAW:
             red = sorted(rng.sample(reds, 6))
             blue = blues[int(rng.random()*len(blues))]
@@ -102,8 +105,32 @@ def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
             result["ge5"] += hits >= 5
             result["ge6"] += hits == 6
             result["blue"] += blue_hit
+            draw_ge3 += hits >= 3
+            draw_ge4 += hits >= 4
+            draw_ge5 += hits >= 5
+            draw_ge6 += hits == 6
+            draw_blue += blue_hit
             tier = classify(hits, blue_hit)
-            if tier is not None: result["prizes"][tier] += 1
+            if tier is not None:
+                result["prizes"][tier] += 1
+                prize_counts[tier] += 1
+            ticket_notes.append(
+                f"{'-'.join(f'{n:02d}' for n in red)}+{blue:02d}:"
+                f"{hits}{'+B' if blue_hit else ''}"
+                f"{'=' + str(tier+1) if tier is not None else ''}")
+        if detail_writer is not None:
+            detail_writer.writerow({
+                "issue": target["issue"],
+                "actual": f"{'-'.join(f'{n:02d}' for n in target['red'])}+{target['blue']:02d}",
+                "model": model,
+                "seed": seed,
+                "tickets_14": ";".join(ticket_notes),
+                "ge3": draw_ge3, "ge4": draw_ge4, "ge5": draw_ge5,
+                "ge6": draw_ge6, "blue_hits": draw_blue,
+                "prize1": prize_counts[0], "prize2": prize_counts[1],
+                "prize3": prize_counts[2], "prize4": prize_counts[3],
+                "prize5": prize_counts[4], "prize6": prize_counts[5],
+            })
     return result
 
 def summarize(values):
