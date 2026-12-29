@@ -53,3 +53,12 @@
 ## 复算
 运行全历史：`python3 ssq_research/scripts/rolling_backtest_28yuan.py ssq_research/ssq_2013_2026.csv`
 时间外起点参数：`python3 ssq_research/scripts/rolling_backtest_28yuan.py ssq_research/ssq_2013_2026.csv 2025001`
+
+
+## 逐期选号明细审计
+- 已另存一个固定种子（20261230）的逐期逐注明细CSV，覆盖2013101—2026150，三模型各2008期，共6,024行；每行包含当期开奖号码、14注实际模拟号码、红球命中数、蓝球命中和奖级计数。
+- 明细文件：`audit/first_seed_per_draw_2013_2026.csv`。
+- 该明细用于逐注抽查，不代表100个种子的平均结果；总体表仍按100个固定种子计算。
+- 可复现脚本新增可选起始期号与明细输出参数。例如：
+  `python3 ssq_research/scripts/rolling_backtest_28yuan.py ssq_research/ssq_2013_2026.csv 2013101 audit/my_detail.csv`
+- 注意：脚本以Python标准库实现；在独立环境实际运行并逐项核对前，明细CSV与脚本输出的跨环境一致性仍应视为待复验。
