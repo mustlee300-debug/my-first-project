@@ -69,18 +69,19 @@ def candidate_pools(history, model):
         blues.sort(key=lambda n: (-bscore(n), n))
     return reds[:14], blues[:8]
 
-def classify(red_hits, blue_hit):
-    # Index order: first through sixth prize.
+def classify(red_hits, blue_hit, fu_yun_active=False):
+    # Index order: first through sixth prize, then Fu-yun prize.
     if red_hits == 6: return 0 if blue_hit else 1
     if red_hits == 5: return 2 if blue_hit else 3
     if red_hits == 4: return 3 if blue_hit else 4
     if red_hits == 3 and blue_hit: return 4
+    if red_hits == 3 and fu_yun_active: return 6
     if blue_hit: return 5
     return None
 
 def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
     result = {"ge3":0, "ge4":0, "ge5":0, "ge6":0, "blue":0,
-              "prizes":[0]*6, "tickets":0}
+              "prizes":[0]*7, "tickets":0}
     for target_idx in range(start_idx, len(draws)):
         history = draws[target_idx-WINDOW:target_idx]
         target = draws[target_idx]
@@ -89,7 +90,7 @@ def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
                           MODEL_OFFSET[model]) & 0xffffffff)
         seen = set()
         ticket_notes = []
-        prize_counts = [0]*6
+        prize_counts = [0]*7
         draw_ge3 = draw_ge4 = draw_ge5 = draw_ge6 = draw_blue = 0
         while len(seen) < TICKETS_PER_DRAW:
             red = sorted(rng.sample(reds, 6))
@@ -110,14 +111,16 @@ def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
             draw_ge5 += hits >= 5
             draw_ge6 += hits == 6
             draw_blue += blue_hit
-            tier = classify(hits, blue_hit)
+            fu_yun_active = "2026014" <= target["issue"] <= "2026075"
+            tier = classify(hits, blue_hit, fu_yun_active)
             if tier is not None:
                 result["prizes"][tier] += 1
                 prize_counts[tier] += 1
+            award = "=福运5元" if tier == 6 else (
+                "=奖" + str(tier+1) if tier is not None else "")
             ticket_notes.append(
                 f"{'-'.join(f'{n:02d}' for n in red)}+{blue:02d}:"
-                f"{hits}{'+B' if blue_hit else ''}"
-                f"{'=福运5元' if tier == 6 else ('=奖' + str(tier+1) if tier is not None else '')}")
+                f"{hits}{'+B' if blue_hit else ''}{award}")
         if detail_writer is not None:
             detail_writer.writerow({
                 "issue": target["issue"],
@@ -130,6 +133,7 @@ def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
                 "prize1": prize_counts[0], "prize2": prize_counts[1],
                 "prize3": prize_counts[2], "prize4": prize_counts[3],
                 "prize5": prize_counts[4], "prize6": prize_counts[5],
+                "prize_fu_yun": prize_counts[6],
             })
     return result
 
@@ -159,7 +163,7 @@ def main():
     detail_writer = csv.DictWriter(detail_file, fieldnames=[
         "issue", "actual", "model", "seed", "tickets_14", "ge3", "ge4",
         "ge5", "ge6", "blue_hits", "prize1", "prize2", "prize3",
-        "prize4", "prize5", "prize6"]) if detail_file else None
+        "prize4", "prize5", "prize6", "prize_fu_yun"]) if detail_file else None
     if detail_writer: detail_writer.writeheader()
     try:
         for model in ("A", "B", "R"):
