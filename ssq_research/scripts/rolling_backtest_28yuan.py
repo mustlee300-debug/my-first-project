@@ -117,7 +117,7 @@ def run_seed(draws, seed, model, start_idx=WINDOW, detail_writer=None):
             ticket_notes.append(
                 f"{'-'.join(f'{n:02d}' for n in red)}+{blue:02d}:"
                 f"{hits}{'+B' if blue_hit else ''}"
-                f"{'=' + str(tier+1) if tier is not None else ''}")
+                f"{'=福运5元' if tier == 6 else ('=奖' + str(tier+1) if tier is not None else '')}")
         if detail_writer is not None:
             detail_writer.writerow({
                 "issue": target["issue"],
@@ -142,7 +142,7 @@ def summarize(values):
         sd = math.sqrt(sum((x-mean)**2 for x in xs)/(len(xs)-1))
         out[key] = (round(mean, 2), round(sd, 2))
     out["prizes"] = [round(sum(v["prizes"][i] for v in values)/len(values), 2)
-                     for i in range(6)]
+                     for i in range(7)]
     return out
 
 def main():
