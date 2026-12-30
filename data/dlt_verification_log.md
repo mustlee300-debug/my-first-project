@@ -1123,3 +1123,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2015110（2015-09-21）：02 07 10 22 30 + 07 11。云南体彩网：https://yntc8.cn/news/2015092240367.html
 
 本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 341期；`third_party_assisted_pending_official` 88期；`historical_record_imported_not_individually_rechecked` 1677期。
+
+
+## 2015年度批量核验：第15111—15120期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批7期找到体彩官方站点完整号码公告并与CSV一致，升级为 `official_verified`；15114、15116、15119期目前仅找到第三方完整历史记录，保留待官方确认。
+
+### 官方来源完整核验并升级7期
+- 2015111（2015-09-23）：07 08 16 24 28 + 03 10。云南体彩网：https://yntc8.cn/news/2015092440419.html
+- 2015112（2015-09-26）：04 05 15 19 28 + 04 11。云南体彩网：https://yntc8.cn/news/2015092840555.html
+- 2015113（2015-09-28）：01 14 21 29 33 + 02 10。云南体彩网：https://yntc8.cn/news/2015092940576.html
+- 2015115（2015-10-03）：08 12 13 14 16 + 03 09。云南体彩网：https://yntc8.cn/news/2015100440710.html
+- 2015117（2015-10-07）：06 17 20 30 33 + 10 11。云南体彩网：https://yntc8.cn/news/2015100840763.html
+- 2015118（2015-10-10）：03 07 20 24 31 + 04 09。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-68839.html
+- 2015120（2015-10-14）：01 09 15 24 32 + 05 10。云南体彩网：https://yntc8.cn/news/2015101440937.html
+
+### 第三方辅助核对并更新3期
+- 2015114（2015-09-30）：09 18 24 31 34 + 02 10。
+- 2015116（2015-10-05）：07 10 19 24 33 + 03 07。
+- 2015119（2015-10-12）：01 08 12 16 21 + 06 11。
+
+以上3期完整号码及开奖日期与CSV一致，第三方历史数据表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history。本批未找到可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增7期官方核验、3期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 348期；`third_party_assisted_pending_official` 91期；`historical_record_imported_not_individually_rechecked` 1667期。
