@@ -436,3 +436,8 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 ## 13140期状态审慎修正
 - 2013140：对应江苏体彩网页本轮无法读取正文，当前未能独立确认该公告确实列出本期完整号码，因此撤销本轮误升级，恢复为 historical_record_imported_not_individually_rechecked；保留官方PDF原始链接作为待读取线索。后续取得可读官方正文后再升级。
+
+
+## 2013年度追加官方来源核验（13149期）
+- 2013149（2013-12-21）：江苏省体育彩票管理中心官方报道明确列出完整开奖号码前区06 07 08 09 13、后区05 07，与仓库期号、日期、号码逐字段一致。来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-51377.html。
+- 本轮新增升级为 official_verified。
