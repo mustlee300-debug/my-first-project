@@ -607,3 +607,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2014032（2014-03-22）：02 05 06 09 31 + 02 09。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-53043.html；https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-53115.html
 
 以上5期均完成期号、开奖日期、前区和后区号码逐字段一致性核对，官方来源已写入CSV。
+
+
+## 2014年度继续核验：14018—14035期批次
+
+### 官方来源核验并升级7期
+云南省体育彩票管理中心官方网站（云南体彩网）发布的完整开奖报道列出对应期号及开奖号码，逐字段与CSV的日期、前区5码、后区2码核对一致，升级为 `official_verified`：
+- 2014020（2014-02-22）：01 14 17 30 35 + 06 07。https://yntc8.cn/news/2014022328000.html
+- 2014022（2014-02-26）：03 06 10 16 25 + 10 11。https://yntc8.cn/news/2014022728084.html
+- 2014025（2014-03-05）：19 20 27 32 34 + 06 08。https://yntc8.cn/news/2014030628233.html
+- 2014028（2014-03-12）：03 10 20 25 30 + 10 12。https://yntc8.cn/news/2014031328363.html
+- 2014033（2014-03-24）：01 07 08 28 29 + 04 08。https://yntc8.cn/news/2014032528568.html
+- 2014034（2014-03-26）：03 11 14 27 32 + 05 07。https://yntc8.cn/news/2014032828689.html
+- 2014035（2014-03-29）：09 12 14 28 29 + 03 10。https://yntc8.cn/news/2014033028717.html
+
+### 第三方辅助核对并更新5期
+以下记录通过顺牛网、东方财富、旺彩等第三方历史开奖页面交叉核对，号码和日期与CSV一致，状态更新为 `third_party_assisted_pending_official`，不计入官方核验：
+- 2014018（2014-02-17）：08 09 12 28 34 + 02 12。https://www.sniuw.com/open/dlt?page=95
+- 2014019（2014-02-19）：07 12 22 29 32 + 11 12。https://www.sniuw.com/open/dlt?page=95
+- 2014023（2014-03-01）：04 13 15 29 33 + 05 09。https://caipiao.eastmoney.com/Result/Category/dlt?id=14023&type=dlt；https://h5.wcssq.cn/detail/daletou/14023
+- 2014026（2014-03-08）：05 10 12 15 26 + 04 08。https://h5.wcssq.cn/detail/daletou/14026
+- 2014030（2014-03-17）：03 14 18 29 35 + 11 12。云南体彩网文章标注“来源：转载”，故仅作第三方辅助，不升级为官方核验。https://yntc8.cn/news/2014031828446.html
+
+14021、14024、14027、14031、14032已在上一批官方核验。本批没有把转载文章或第三方开奖列表计入官方核验。
