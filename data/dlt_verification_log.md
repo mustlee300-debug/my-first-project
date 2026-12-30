@@ -595,3 +595,15 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2014017（2014-02-15）：05 10 11 23 34 + 01 10。https://www.js-lottery.com/xwzx/zdgz/cms/post-52379.html
 
 每一期均完成日期及7个号码逐字段一致性检查。官方来源链接已写入CSV。
+
+
+### 2014年度官方核验第二批（14021、14024、14027、14031、14032期）
+
+通过江苏体彩网官方站点可读取的完整开奖报道，逐项比对期号、日期及7个号码，以下5期与CSV完全一致，升级为 `official_verified`：
+- 2014021（2014-02-24）：06 10 17 23 24 + 03 09。https://www.js-lottery.com/xwzx/zdgz/cms/post-52569.html
+- 2014024（2014-03-03）：07 11 15 31 32 + 06 11。https://api.js-lottery.com/wfzq/dlt/xwzx/cms/post-52704.html
+- 2014027（2014-03-10）：09 10 24 28 29 + 10 12。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-52842.html；https://www.js-lottery.com/xwzx/zdgz/cms/post-52814.html
+- 2014031（2014-03-19）：06 15 27 32 33 + 03 04。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-53093.html
+- 2014032（2014-03-22）：02 05 06 09 31 + 02 09。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-53043.html；https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-53115.html
+
+以上5期均完成期号、开奖日期、前区和后区号码逐字段一致性核对，官方来源已写入CSV。
