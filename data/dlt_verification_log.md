@@ -1717,3 +1717,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 513期；`third_party_assisted_pending_official` 163期；`historical_record_imported_not_individually_rechecked` 1430期。
+
+
+## 2017年度批量核验：第17051—17060期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批8期找到江苏体彩或云南体彩完整号码公告并与CSV一致，升级为 `official_verified`；另2期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级8期
+- 2017052（2017-05-08）：03 19 24 28 33 + 04 12。江苏体彩网：https://www.js-lottery.com/cms/post-77436.html
+- 2017053（2017-05-10）：06 19 20 22 26 + 01 11。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-77707.html
+- 2017054（2017-05-13）：16 29 30 32 33 + 04 05。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-77509.html
+- 2017056（2017-05-17）：01 04 24 27 32 + 03 10。江苏体彩网：https://www.js-lottery.com/cms/post-77573.html
+- 2017057（2017-05-20）：12 16 19 23 24 + 02 05。云南体彩网：https://yntc8.cn/news/2017052153917.html
+- 2017058（2017-05-22）：14 18 20 21 28 + 03 06。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-77665.html
+- 2017059（2017-05-24）：08 11 13 15 17 + 03 10。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-77681.html
+- 2017060（2017-05-27）：09 15 20 26 31 + 05 12。云南体彩网：https://yntc8.cn/news/2017052854073.html
+
+### 第三方辅助核对并更新2期
+- 2017051（2017-05-06）：14 17 18 22 29 + 10 11。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17051
+- 2017055（2017-05-15）：19 20 22 30 33 + 03 09。足彩网开奖公告转载页：https://news.zgzcw.com/dlt/zx_4013.shtml
+
+以上2期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增8期官方核验、2期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 521期；`third_party_assisted_pending_official` 165期；`historical_record_imported_not_individually_rechecked` 1420期。
