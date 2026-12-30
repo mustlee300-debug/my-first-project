@@ -1660,8 +1660,8 @@ issue,date,front,back,source,verification_status
 2024004,2024-01-08,02 06 18 19 27,08 09,https://api.js-lottery.com/cms/post-140512.html,official_verified
 2024005,2024-01-10,03 05 07 09 12,05 08,https://api.js-lottery.com/cms/post-140534.html,official_verified
 2024006,2024-01-13,08 13 16 17 33,02 10,https://www.js-lottery.com/cms/post-140554.html,official_verified
-2024007,2024-01-15,04 05 28 34 35,04 11,https://pdf.sporttery.cn/33800/24007/24007.pdf,historical_record_imported_not_individually_rechecked
-2024008,2024-01-17,04 06 11 20 30,03 05,https://pdf.sporttery.cn/33800/24008/24008.pdf,historical_record_imported_not_individually_rechecked
+2024007,2024-01-15,04 05 28 34 35,04 11,https://www.js-lottery.com/cms/post-140569.html,official_verified
+2024008,2024-01-17,04 06 11 20 30,03 05,https://www.js-lottery.com/cms/post-140586.html,official_verified
 2024009,2024-01-20,15 18 19 24 26,05 09,https://pdf.sporttery.cn/33800/24009/24009.pdf,historical_record_imported_not_individually_rechecked
 2024010,2024-01-22,02 08 10 15 27,02 08,https://pdf.sporttery.cn/33800/24010/24010.pdf,historical_record_imported_not_individually_rechecked
 2024011,2024-01-24,01 03 27 32 34,01 07,https://pdf.sporttery.cn/33800/24011/24011.pdf,historical_record_imported_not_individually_rechecked
@@ -1812,7 +1812,7 @@ issue,date,front,back,source,verification_status
 2025004,2025-01-08,02 05 09 13 33,01 07,https://api.js-lottery.com/cms/post-143488.html,official_verified
 2025005,2025-01-11,05 06 08 31 32,09 11,https://api.js-lottery.com/cms/post-143503.html,official_verified
 2025006,2025-01-13,03 04 13 19 35,03 10,https://pdf.sporttery.cn/33800/25006/25006.pdf,historical_record_imported_not_individually_rechecked
-2025007,2025-01-15,15 22 23 25 31,01 09,https://pdf.sporttery.cn/33800/25007/25007.pdf,historical_record_imported_not_individually_rechecked
+2025007,2025-01-15,15 22 23 25 31,01 09,https://api.js-lottery.com/cms/post-143525.html,official_verified
 2025008,2025-01-18,01 05 07 13 35,05 12,https://pdf.sporttery.cn/33800/25008/25008.pdf,historical_record_imported_not_individually_rechecked
 2025009,2025-01-20,03 19 21 30 32,06 09,https://pdf.sporttery.cn/33800/25009/25009.pdf,historical_record_imported_not_individually_rechecked
 2025010,2025-01-22,05 21 28 30 32,07 12,https://pdf.sporttery.cn/33800/25010/25010.pdf,historical_record_imported_not_individually_rechecked
@@ -2091,10 +2091,10 @@ issue,date,front,back,source,verification_status
 2026133,2026-11-21,10 11 25 30 32,09 10,https://pdf.sporttery.cn/33800/26133/26133.pdf,historical_record_imported_not_individually_rechecked
 2026134,2026-11-23,04 15 17 24 31,06 09,Third-party historical archive; official verification pending,third_party_assisted_pending_official
 2026135,2026-11-25,01 08 20 24 33,03 04,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026136,2026-11-28,01 12 24 28 32,01 08,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026137,2026-11-30,01 06 10 17 26,02 05,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026138,2026-12-02,05 06 08 17 19,06 08,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026139,2026-12-05,03 13 17 29 32,04 05,Third-party historical archive; official verification pending,third_party_assisted_pending_official
+2026136,2026-11-28,01 12 24 28 32,01 08,https://api.js-lottery.com/cms/post-148328.html,official_verified
+2026137,2026-11-30,01 06 10 17 26,02 05,https://www.js-lottery.com/cms/post-148337.html,official_verified
+2026138,2026-12-02,05 06 08 17 19,06 08,https://api.js-lottery.com/cms/post-148358,official_verified
+2026139,2026-12-05,03 13 17 29 32,04 05,https://api.js-lottery.com/cms/post-148370.html,official_verified
 2026140,2026-12-07,02 04 12 18 27,05 12,https://api.js-lottery.com/wfzq/dlt/data,official_verified
 2026141,2026-12-09,01 02 06 18 34,08 11,https://api.js-lottery.com/wfzq/dlt/data,official_verified
 2026142,2026-12-12,13 23 28 31 35,03 09,https://api.js-lottery.com/wfzq/dlt/data,official_verified
