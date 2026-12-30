@@ -50,3 +50,20 @@
 - 证据页面：https://www.js-lottery.com/xwzx/zdgz/cms/post-45138.html
 - 本次仅核验开奖号码及日期，不以第三方历史页面代替官方证据。
 
+## 2013年追加官方复核批次（2026-12-30）
+
+本批次依据江苏体彩网官方站点文章逐条比对期号、开奖日期和前后区号码，且均与原CSV记录完全一致：
+
+| 期号 | 日期 | 前区 | 后区 | 官方来源 |
+|---|---|---|---|---|
+| 2013003 | 2013-01-07 | 01 16 18 21 31 | 09 12 | https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-45209.html |
+| 2013004 | 2013-01-09 | 07 08 12 20 25 | 03 07 | https://api.js-lottery.com/wfzq/dlt/xwzx/cms/post-45391.html |
+| 2013006 | 2013-01-14 | 08 20 25 31 32 | 05 07 | https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-45342.html |
+| 2013111 | 2013-09-23 | 07 12 13 20 27 | 01 03 | https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-49884.html |
+| 2013147 | 2013-12-16 | 03 09 22 24 25 | 05 09 | https://api.js-lottery.com/wfzq/dlt/xwzx/cms/post-51266.html |
+| 2013151 | 2013-12-25 | 02 13 21 27 30 | 03 04 | https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-51474.html |
+| 2013153 | 2013-12-30 | 04 05 16 17 30 | 03 09 | https://www.js-lottery.com/xwzx/zdgz/cms/post-51550.html |
+
+- 本批新增官方核验7期；连同此前核验的2013001，2013年已官方核验8期。
+- 2013年其余145期仍保持未逐期官方复核状态；不得把第三方历史索引计入官方核验。
+
