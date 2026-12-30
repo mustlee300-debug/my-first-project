@@ -1947,3 +1947,28 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 576期；`third_party_assisted_pending_official` 200期；`historical_record_imported_not_individually_rechecked` 1330期。
+
+
+## 2017年度收官核验：第17151—17153期（2026-12-30）
+
+2017年度最后3期逐期比对开奖日期、前区5码及后区2码。本批2期找到江苏体彩完整号码公告并与CSV一致，升级为 `official_verified`；17151期目前仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级2期
+- 2017152（2017-12-27）：02 04 07 23 28 + 02 08。江苏体彩网：https://www.js-lottery.com/cms/post-81188.html
+- 2017153（2017-12-30）：01 09 24 26 34 + 09 12。江苏体彩网：https://www.js-lottery.com/cms/post-81240.html
+
+### 第三方辅助核对并更新1期
+- 2017151（2017-12-25）：05 06 23 28 32 + 04 05。彩宝网历史开奖页：https://www.00038.cn/kjh/dlt/2017151.htm
+
+17151期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增2期官方核验、1期第三方辅助待官方确认；未修改开奖日期或号码。
+
+### 2017年度核验结项
+2017年共153期（17001—17153）。全年度逐期完成状态核对，年度分布如下：
+- `official_verified`：90期
+- `third_party_assisted_pending_official`：63期
+- `historical_record_imported_not_individually_rechecked`：0期
+
+### 全库累计统计（2013—2026）
+全库2106期：`official_verified` 578期；`third_party_assisted_pending_official` 201期；`historical_record_imported_not_individually_rechecked` 1327期。
