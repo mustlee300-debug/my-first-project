@@ -1625,3 +1625,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 492期；`third_party_assisted_pending_official` 144期；`historical_record_imported_not_individually_rechecked` 1470期。
+
+
+## 2017年度批量核验：第17011—17020期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批6期找到云南体彩、国家体育总局转载中国体彩网或江苏体彩网完整号码公告并与CSV一致，升级为 `official_verified`；另4期目前仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级6期
+- 2017013（2017-02-06）：05 12 17 30 34 + 11 12。云南体彩网：https://yntc8.cn/news/2017021051446.html
+- 2017014（2017-02-08）：04 08 15 24 25 + 02 05。云南体彩网：https://yntc8.cn/news/2017020951428.html
+- 2017015（2017-02-11）：01 07 19 27 34 + 01 02。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21185725/content.html
+- 2017016（2017-02-13）：03 13 28 30 33 + 09 10。云南体彩网：https://yntc8.cn/news/2017022051699.html
+- 2017018（2017-02-18）：06 07 10 17 23 + 01 09。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-75849.html
+- 2017019（2017-02-20）：02 06 14 23 25 + 02 10。云南体彩网：https://yntc8.cn/news/2017022551805.html
+
+### 第三方辅助核对并更新4期
+- 2017011（2017-01-25）：05 15 21 29 34 + 06 09。壹彩网历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history
+- 2017012（2017-02-04）：04 05 24 26 35 + 07 12。彩之家转载中国体彩网来源：https://www.cpzj.com/dlt/news/41909.html
+- 2017017（2017-02-15）：04 19 24 26 29 + 04 06。唯彩看球历史开奖页：https://www.vipc.cn/result/dlt/17017
+- 2017020（2017-02-22）：16 21 24 27 28 + 04 07。壹彩网历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history
+
+以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 498期；`third_party_assisted_pending_official` 148期；`historical_record_imported_not_individually_rechecked` 1460期。
