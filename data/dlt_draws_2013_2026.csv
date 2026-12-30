@@ -1,9 +1,9 @@
 issue,date,front,back,source,verification_status
 2013001,2013-01-02,06 09 11 31 32,05 11,https://www.js-lottery.com/xwzx/zdgz/cms/post-45138.html,official_verified
-2013002,2013-01-05,04 20 27 31 32,06 12,https://pdf.sporttery.cn/33800/13002/13002.pdf,historical_record_imported_not_individually_rechecked
+2013002,2013-01-05,04 20 27 31 32,06 12,https://h5.wcssq.cn/detail/daletou/13002;https://sports.sina.com.cn/l/2013-01-05/21336364863.shtml,third_party_assisted_pending_official
 2013003,2013-01-07,01 16 18 21 31,09 12,https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-45209.html,official_verified
 2013004,2013-01-09,07 08 12 20 25,03 07,https://api.js-lottery.com/wfzq/dlt/xwzx/cms/post-45391.html,official_verified
-2013005,2013-01-12,18 22 26 28 31,10 12,https://pdf.sporttery.cn/33800/13005/13005.pdf,historical_record_imported_not_individually_rechecked
+2013005,2013-01-12,18 22 26 28 31,10 12,https://caipiao.eastmoney.com/pub/Result/History/dlt?page=42,third_party_assisted_pending_official
 2013006,2013-01-14,08 20 25 31 32,05 07,https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-45342.html,official_verified
 2013007,2013-01-16,14 29 32 33 34,03 06,https://api.js-lottery.com/wfzq/dlt/xwzx/cms/post-45406.html,official_verified
 2013008,2013-01-19,02 07 25 29 34,03 06,https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-45438.html,official_verified
@@ -14,17 +14,17 @@ issue,date,front,back,source,verification_status
 2013013,2013-01-30,13 15 29 30 35,01 11,https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-45656.html,official_verified
 2013014,2013-02-02,05 08 25 29 31,02 04,https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-46125.html,official_verified
 2013015,2013-02-04,14 15 26 32 33,01 11,https://yntc8.cn/news/2013020520476.html,official_verified
-2013016,2013-02-06,05 15 19 27 32,08 09,https://pdf.sporttery.cn/33800/13016/13016.pdf,historical_record_imported_not_individually_rechecked
+2013016,2013-02-06,05 15 19 27 32,08 09,https://cai8.wang/lottery/dlt/history/2013,third_party_assisted_pending_official
 2013017,2013-02-16,11 14 22 29 34,05 11,https://www.js-lottery.com/xwzx/zdgz/cms/post-45838.html,official_verified
 2013018,2013-02-18,20 23 31 33 34,03 09,https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-45859.html,official_verified
 2013019,2013-02-20,06 12 17 29 30,07 11,https://www.js-lottery.com/xwzx/zdgz/cms/post-46025.html,official_verified
-2013020,2013-02-23,06 11 20 31 32,05 09,https://pdf.sporttery.cn/33800/13020/13020.pdf,historical_record_imported_not_individually_rechecked
+2013020,2013-02-23,06 11 20 31 32,05 09,https://h5.wcssq.cn/detail/daletou/13020;https://cai8.wang/lottery/dlt/history/2013,third_party_assisted_pending_official
 2013021,2013-02-25,23 24 28 30 33,01 11,https://yntc8.cn/news/2013022620865.html,official_verified
-2013022,2013-02-27,03 04 13 17 23,03 08,https://pdf.sporttery.cn/33800/13022/13022.pdf,historical_record_imported_not_individually_rechecked
+2013022,2013-02-27,03 04 13 17 23,03 08,https://h5.wcssq.cn/detail/daletou/13022;https://sports.sina.com.cn/l/2013-02-27/21396440045.shtml,third_party_assisted_pending_official
 2013023,2013-03-02,05 19 24 26 35,05 07,https://www.js-lottery.com/xwzx/zdgz/cms/post-46215.html,official_verified
 2013024,2013-03-04,09 12 14 18 24,01 04,https://www.js-lottery.com/xwzx/zdgz/cms/post-46242.html,official_verified
-2013025,2013-03-06,03 23 25 26 28,10 12,https://pdf.sporttery.cn/33800/13025/13025.pdf,historical_record_imported_not_individually_rechecked
-2013026,2013-03-09,02 10 16 30 33,05 06,https://pdf.sporttery.cn/33800/13026/13026.pdf,historical_record_imported_not_individually_rechecked
+2013025,2013-03-06,03 23 25 26 28,10 12,https://h5.wcssq.cn/detail/daletou/13025;https://cai8.wang/lottery/dlt/history/2013,third_party_assisted_pending_official
+2013026,2013-03-09,02 10 16 30 33,05 06,https://h5.wcssq.cn/detail/daletou/13026;https://finance.people.com.cn/n/2013/0312/c70846-20764918.html,third_party_assisted_pending_official
 2013027,2013-03-11,03 12 14 24 35,03 08,https://pdf.sporttery.cn/33800/13027/13027.pdf,historical_record_imported_not_individually_rechecked
 2013028,2013-03-13,13 19 28 30 34,08 12,https://pdf.sporttery.cn/33800/13028/13028.pdf,historical_record_imported_not_individually_rechecked
 2013029,2013-03-16,05 07 17 25 26,04 10,https://www.js-lottery.com/xwzx/zdgz/cms/post-46575.html,official_verified
