@@ -1671,3 +1671,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上5期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增5期官方核验、5期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 503期；`third_party_assisted_pending_official` 153期；`historical_record_imported_not_individually_rechecked` 1450期。
+
+
+## 2017年度批量核验：第17031—17040期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批4期找到云南体彩或上海市体育彩票管理中心完整号码公告并与CSV一致，升级为 `official_verified`；另6期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级4期
+- 2017031（2017-03-20）：02 16 17 30 32 + 02 09。云南体彩网：https://yntc8.cn/news/2017032152413.html
+- 2017034（2017-03-27）：06 12 21 26 29 + 02 11。云南体彩网：https://yntc8.cn/news/2017032852556.html
+- 2017035（2017-03-29）：14 17 22 30 33 + 07 12。上海市体育彩票管理中心开奖公告（新民晚报刊载）：https://xmwb.xinmin.cn/resfile/2017-03-30/A12/A12.pdf#page=1
+- 2017038（2017-04-05）：04 05 13 18 27 + 03 09。云南体彩网：https://yntc8.cn/news/2017040652820.html
+
+### 第三方辅助核对并更新6期
+- 2017032（2017-03-22）：02 13 14 18 29 + 03 09。趣味网历史开奖归档：https://www.qwyd.net/caipiao/daletou/index19.html
+- 2017033（2017-03-25）：15 22 23 25 34 + 05 11。趣味网历史开奖归档：https://www.qwyd.net/caipiao/daletou/index19.html
+- 2017036（2017-04-01）：01 04 09 18 33 + 02 05。趣味网历史开奖归档：https://www.qwyd.net/caipiao/daletou/index18.html
+- 2017037（2017-04-03）：13 15 16 32 34 + 06 11。东方财富网历史开奖页：https://caipiao.eastmoney.com/pub/Result/History/dlt?page=30
+- 2017039（2017-04-08）：05 06 14 17 26 + 03 08。趣味网历史开奖归档：https://www.qwyd.net/caipiao/daletou/index18.html
+- 2017040（2017-04-10）：04 06 10 23 29 + 09 11。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17040
+
+以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。CSV中原先保存的 `pdf.sporttery.cn` 官方PDF地址，本批尝试访问未能读取内容，因此没有仅凭不可读取链接将记录升级为官方核验。
+
+本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 507期；`third_party_assisted_pending_official` 159期；`historical_record_imported_not_individually_rechecked` 1440期。
