@@ -1237,3 +1237,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 ### 全库累计统计（2013—2026）
 全库2106期：`official_verified` 375期；`third_party_assisted_pending_official` 97期；`historical_record_imported_not_individually_rechecked` 1634期。
+
+
+## 2016年度批量核验：第16001—16010期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批9期找到国家体育总局/中国体彩网或省级体彩官方完整号码公告并与CSV一致，升级为 `official_verified`；16007期本批仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级9期
+- 2016001（2016-01-02）：01 07 19 20 30 + 05 10。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21206790/content.html
+- 2016002（2016-01-04）：07 12 18 25 35 + 07 09。云南体彩网：https://yntc8.cn/news/2016010642895.html
+- 2016003（2016-01-06）：04 12 17 22 26 + 06 07。云南体彩网：https://yntc8.cn/news/2016010742904.html
+- 2016004（2016-01-09）：10 20 23 32 35 + 09 10。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21206580/content.html
+- 2016005（2016-01-11）：06 09 12 15 20 + 08 11。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21206348/content.html
+- 2016006（2016-01-13）：14 16 17 22 24 + 02 09。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-70096.html
+- 2016008（2016-01-18）：05 12 31 34 35 + 04 05。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-70320.html
+- 2016009（2016-01-20）：05 08 10 17 20 + 02 12。云南体彩网：https://yntc8.cn/news/2016012143193.html
+- 2016010（2016-01-23）：12 13 15 16 28 + 02 05。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21205677/content.html
+
+### 第三方辅助核对并更新1期
+- 2016007（2016-01-16）：02 05 14 32 35 + 01 03。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/16007
+
+16007期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 384期；`third_party_assisted_pending_official` 98期；`historical_record_imported_not_individually_rechecked` 1624期。
