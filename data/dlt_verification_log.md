@@ -1365,3 +1365,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 16058期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 430期；`third_party_assisted_pending_official` 102期；`historical_record_imported_not_individually_rechecked` 1574期。
+
+
+## 2016年度批量核验：第16061—16070期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批9期找到国家体育总局/中国体彩网、省级体彩官方站点或标注浙江体育彩票网的官方开奖公告并与CSV一致，升级为 `official_verified`；16066期目前仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级9期
+- 2016061（2016-05-28）：09 15 17 21 23 + 07 12。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21198068/content.html
+- 2016062（2016-05-30）：02 10 14 15 35 + 01 09。浙江日报刊载体彩大乐透官方开奖公告（标注浙江体育彩票网）：https://zjrb.zjol.com.cn/html/2016-05/31/content_2976371.htm?div=-1
+- 2016063（2016-06-01）：08 12 22 27 35 + 05 09。云南体彩网：https://yntc8.cn/news/2016060146011.html
+- 2016064（2016-06-04）：01 02 10 18 35 + 05 11。云南体彩网：https://yntc8.cn/news/2016060546070.html
+- 2016065（2016-06-06）：01 09 18 22 24 + 11 12。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21197582/content.html
+- 2016067（2016-06-11）：02 08 11 13 19 + 02 08。浙江体育彩票网开奖公告（浙江日报PDF）：https://www.ttb0571.com/Img/2016/8/p201608160ab47fba6d3541efa6ef192e9340ffec.pdf#page=1
+- 2016068（2016-06-13）：05 07 22 26 34 + 07 12。云南体彩网：https://yntc8.cn/news/2016061446245.html
+- 2016069（2016-06-15）：14 17 19 23 30 + 02 09。台州体彩网公告（标注浙江体育彩票网）：https://tz.zjol.com.cn/07tztk/system/2016/06/16/020515150.shtml
+- 2016070（2016-06-18）：02 09 13 19 23 + 05 07。云南体彩网：https://yntc8.cn/news/2016062046362.html
+
+### 第三方辅助核对并更新1期
+- 2016066（2016-06-08）：10 28 29 31 33 + 05 11。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/16066
+
+16066期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 439期；`third_party_assisted_pending_official` 103期；`historical_record_imported_not_individually_rechecked` 1564期。
