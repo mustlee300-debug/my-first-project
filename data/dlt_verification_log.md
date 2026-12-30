@@ -352,3 +352,9 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 本次新增官方核验：1期。其他检索到的第三方/媒体记录不升级官方状态。
 - 全库回读统计：2106期；official_verified 78期；third_party_assisted_pending_official 22期；historical_record_imported_not_individually_rechecked 2006期。
 
+## 2014-01-01 追加核验
+- 2014001（2014-01-01）：前区 05 13 20 23 29；后区 08 11。
+- 官方来源：江苏省体育彩票管理中心，https://www.js-lottery.com/xwzx/zdgz/cms/post-51603.html 。正文列出期号及完整号码，与CSV日期和号码逐字段一致，升级为 official_verified。
+- 本轮另检索2013年13041、13048、13051、13056、13058、13059等期。检索到的东方财富历史表及新浪等记录仅作为第三方辅助，不升级官方状态；13075、13081已在库中官方核验，不重复计数。
+- 本次新增官方核验：1期。全库回读统计：2106期；official_verified 79期；third_party_assisted_pending_official 22期；historical_record_imported_not_individually_rechecked 2005期。
+
