@@ -877,3 +877,21 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2014150（2014-12-22）：19 21 30 33 35 + 05 07。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-63754.html
 
 本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 237期；`third_party_assisted_pending_official` 81期；`historical_record_imported_not_individually_rechecked` 1788期。2014年度累计官方核验119期、第三方辅助27期、未逐期复核8期。
+
+
+## 2014年度收官核验：第14151—14154期（2026-12-30）
+
+2014年度最后4期均找到可读取的体彩官方来源完整开奖号码公告/报道，逐期核对期号、开奖日期、前区5码及后区2码，全部与CSV一致，升级为 `official_verified`：
+
+- 2014151（2014-12-24）：03 08 26 31 32 + 08 12。人民网转载中国体彩网来源：https://caipiao.people.com.cn/n/2014/1225/c373276-26273590.html
+- 2014152（2014-12-27）：05 12 18 24 33 + 01 05。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-63851.html
+- 2014153（2014-12-29）：01 08 13 24 32 + 05 10。云南体彩网：https://yntc8.cn/news/2014123034641.html
+- 2014154（2014-12-31）：05 12 17 23 28 + 02 09。人民网转载中国体彩网来源：https://caipiao.people.com.cn/n/2015/0104/c373276-26320812.html
+
+本批新增4期官方核验，没有新增第三方辅助记录，也未修改开奖日期或号码。
+
+### 2014年度核验结项统计
+2014年共154期：官方核验123期；第三方辅助待官方确认27期；尚未逐期复核4期。所有154期均保留原始期号、开奖日期和7个号码，官方核验状态与辅助状态分开记录。尚余4期未逐期复核，不代表号码有误，只表示本轮未完成逐期官方来源确认。
+
+### 全库累计统计（2013—2026）
+全库2106期：`official_verified` 241期；`third_party_assisted_pending_official` 81期；`historical_record_imported_not_individually_rechecked` 1784期。
