@@ -1694,3 +1694,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。CSV中原先保存的 `pdf.sporttery.cn` 官方PDF地址，本批尝试访问未能读取内容，因此没有仅凭不可读取链接将记录升级为官方核验。
 
 本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 507期；`third_party_assisted_pending_official` 159期；`historical_record_imported_not_individually_rechecked` 1440期。
+
+
+## 2017年度批量核验：第17041—17050期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批6期找到国家体育总局、江苏体彩或云南体彩完整号码公告并与CSV一致，升级为 `official_verified`；另4期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级6期
+- 2017041（2017-04-12）：02 04 06 25 31 + 05 09。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21181700/content.html
+- 2017043（2017-04-17）：06 13 22 25 35 + 09 12。江苏体彩网：https://www.js-lottery.com/cms/post-77098.html
+- 2017044（2017-04-19）：11 16 17 18 25 + 02 09。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21180961/content.html
+- 2017045（2017-04-22）：01 08 11 21 35 + 09 12。江苏体彩网：https://www.js-lottery.com/cms/post-77220.html
+- 2017046（2017-04-24）：04 17 20 23 30 + 02 03。云南体彩网：https://yntc8.cn/news/2017042553282.html
+- 2017050（2017-05-03）：12 14 17 20 28 + 02 06。江苏体彩网：https://www.js-lottery.com/cms/post-77371.html
+
+### 第三方辅助核对并更新4期
+- 2017042（2017-04-15）：02 17 31 33 34 + 01 07。懂球帝历史开奖页：https://m.dongqiudi.com/kaijiang/daletou/17042
+- 2017047（2017-04-26）：15 19 32 33 34 + 09 12。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17047
+- 2017048（2017-04-29）：07 09 13 15 19 + 03 10。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17048
+- 2017049（2017-05-01）：09 12 14 22 31 + 05 08。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17049
+
+以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 513期；`third_party_assisted_pending_official` 163期；`historical_record_imported_not_individually_rechecked` 1430期。
