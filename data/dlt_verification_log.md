@@ -202,3 +202,19 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2013025：江苏体彩网文章 https://www.js-lottery.com/xwzx/zdgz/cms/post-46242.html 仅预告下一期开奖及奖池信息，没有给出13025期实际开奖号码，不作核验依据。
 - 13002、13005、13012、13015、13016、13020、13022、13025、13026、13027等期对应的官方PDF链接已逐条尝试通过当前网页读取通道打开，但本轮读取通道均返回不可访问；因此不能声称已查看PDF正文，也不更改这些期次的核验状态。
 - 本轮未新增官方核验期次；CSV数据保持不变。下一步继续以官方可读的逐期公告/开奖公告为准，遇到不可访问的PDF保留待核状态。
+
+
+## 2013年度批次复核：官方文章新增8期（2026-12-30）
+
+本批通过江苏体彩网官方站点文章核对8期，文章均明确记载对应期号开奖号码；日期及前后区号码与CSV原始行逐字段一致：
+
+- 2013037（2013-04-03）：02 26 31 32 34 + 06 08。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-47040.html
+- 2013043（2013-04-17）：07 13 25 34 35 + 07 09。官方来源：https://api.js-lottery.com/wfzq/dlt/xwzx/cms/post-47368.html
+- 2013044（2013-04-20）：07 11 13 18 28 + 05 10。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-47392.html
+- 2013045（2013-04-22）：08 11 12 21 25 + 02 07。官方来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-47456.html
+- 2013046（2013-04-24）：15 16 19 25 32 + 05 11。官方来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-47475.html
+- 2013106（2013-09-11）：06 07 12 13 27 + 03 12。官方来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-49707.html
+- 2013138（2013-11-25）：03 08 13 17 24 + 07 09。官方来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-50885.html
+- 2013139（2013-11-27）：05 06 18 20 31 + 06 07。官方来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-50938.html
+
+本批新增官方核验8期。其余期次维持原状态。
