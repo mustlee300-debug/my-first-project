@@ -2095,13 +2095,13 @@ issue,date,front,back,source,verification_status
 2026137,2026-11-30,01 06 10 17 26,02 05,Third-party historical archive; official verification pending,third_party_assisted_pending_official
 2026138,2026-12-02,05 06 08 17 19,06 08,Third-party historical archive; official verification pending,third_party_assisted_pending_official
 2026139,2026-12-05,03 13 17 29 32,04 05,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026140,2026-12-07,02 04 12 18 27,05 12,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026141,2026-12-09,01 02 06 18 34,08 11,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026142,2026-12-12,13 23 28 31 35,03 09,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026143,2026-12-14,01 04 21 25 28,06 10,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026144,2026-12-16,11 23 24 26 31,06 12,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026145,2026-12-19,13 16 17 25 29,01 10,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026146,2026-12-21,02 11 15 21 25,02 12,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026147,2026-12-23,02 17 18 23 32,05 12,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026148,2026-12-26,04 10 23 28 33,04 09,Third-party historical archive; official verification pending,third_party_assisted_pending_official
+2026140,2026-12-07,02 04 12 18 27,05 12,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026141,2026-12-09,01 02 06 18 34,08 11,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026142,2026-12-12,13 23 28 31 35,03 09,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026143,2026-12-14,01 04 21 25 28,06 10,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026144,2026-12-16,11 23 24 26 31,06 12,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026145,2026-12-19,13 16 17 25 29,01 10,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026146,2026-12-21,02 11 15 21 25,02 12,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026147,2026-12-23,02 17 18 23 32,05 12,https://api.js-lottery.com/wfzq/dlt/data,official_verified
+2026148,2026-12-26,04 10 23 28 33,04 09,https://api.js-lottery.com/wfzq/dlt/data,official_verified
 2026149,2026-12-28,01 15 18 23 33,06 07,Jiangsu Sports Lottery official announcement (source reference retained in research notes),official_verified
