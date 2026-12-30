@@ -1236,7 +1236,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 2015年共153期（15001—15153）。本年度已逐批检查全部期号并更新状态；各期分为官方已核验、第三方辅助待官方确认、尚未逐期复核三类，未将第三方来源冒充官方凭证。2015年度具体分布以CSV按年份和状态实时汇总为准。
 
 ### 全库累计统计（2013—2026）
-全库2106期：`official_verified` 375期；`third_party_assisted_pending_official` 97期；`historical_record_imported_not_individually_rechecked` 1634期。
+全库2106期：`official_verified` 376期；`third_party_assisted_pending_official` 96期；`historical_record_imported_not_individually_rechecked` 1634期。
 
 
 ## 2016年度批量核验：第16001—16010期（2026-12-30）
@@ -1259,7 +1259,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 16007期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 384期；`third_party_assisted_pending_official` 98期；`historical_record_imported_not_individually_rechecked` 1624期。
+本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 385期；`third_party_assisted_pending_official` 97期；`historical_record_imported_not_individually_rechecked` 1624期。
 
 
 ## 2016年度批量核验：第16011—16020期（2026-12-30）
@@ -1277,7 +1277,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2016019（2016-02-20）：04 11 15 20 26 + 08 09。云南体彩网：https://yntc8.cn/news/2016022243757.html
 - 2016020（2016-02-22）：01 16 22 29 30 + 02 09。云南体彩网：https://yntc8.cn/news/2016022343788.html
 
-本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 394期；`third_party_assisted_pending_official` 98期；`historical_record_imported_not_individually_rechecked` 1614期。
+本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 395期；`third_party_assisted_pending_official` 97期；`historical_record_imported_not_individually_rechecked` 1614期。
 
 
 ## 2016年度批量核验：第16021—16030期（2026-12-30）
@@ -1300,7 +1300,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 16024期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 403期；`third_party_assisted_pending_official` 99期；`historical_record_imported_not_individually_rechecked` 1604期。
+本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 404期；`third_party_assisted_pending_official` 98期；`historical_record_imported_not_individually_rechecked` 1604期。
 
 
 ## 2016年度批量核验：第16031—16040期（2026-12-30）
@@ -1323,7 +1323,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 以上2期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增8期官方核验、2期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 411期；`third_party_assisted_pending_official` 101期；`historical_record_imported_not_individually_rechecked` 1594期。
+本批新增8期官方核验、2期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 412期；`third_party_assisted_pending_official` 100期；`historical_record_imported_not_individually_rechecked` 1594期。
 
 
 ## 2016年度批量核验：第16041—16050期（2026-12-30）
@@ -1341,7 +1341,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2016049（2016-04-30）：03 04 05 27 33 + 04 09。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-71673.html
 - 2016050（2016-05-02）：07 17 21 29 35 + 04 05。云南体彩网：https://yntc8.cn/news/2016050345394.html
 
-本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 421期；`third_party_assisted_pending_official` 101期；`historical_record_imported_not_individually_rechecked` 1584期。
+本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 422期；`third_party_assisted_pending_official` 100期；`historical_record_imported_not_individually_rechecked` 1584期。
 
 
 ## 2016年度批量核验：第16051—16060期（2026-12-30）
@@ -1364,7 +1364,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 16058期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 430期；`third_party_assisted_pending_official` 102期；`historical_record_imported_not_individually_rechecked` 1574期。
+本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 431期；`third_party_assisted_pending_official` 101期；`historical_record_imported_not_individually_rechecked` 1574期。
 
 
 ## 2016年度批量核验：第16061—16070期（2026-12-30）
@@ -1387,7 +1387,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 16066期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 439期；`third_party_assisted_pending_official` 103期；`historical_record_imported_not_individually_rechecked` 1564期。
+本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 440期；`third_party_assisted_pending_official` 102期；`historical_record_imported_not_individually_rechecked` 1564期。
 
 
 ## 2016年度批量核验：第16071—16080期（2026-12-30）
@@ -1410,7 +1410,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 以上3期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增7期官方核验、3期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 446期；`third_party_assisted_pending_official` 106期；`historical_record_imported_not_individually_rechecked` 1554期。
+本批新增7期官方核验、3期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 447期；`third_party_assisted_pending_official` 105期；`historical_record_imported_not_individually_rechecked` 1554期。
 
 
 ## 2016年度批量核验：第16081—16090期（2026-12-30）
@@ -1433,4 +1433,9 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 以上5期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增5期官方核验、5期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 451期；`third_party_assisted_pending_official` 111期；`historical_record_imported_not_individually_rechecked` 1544期。
+本批新增5期官方核验、5期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 452期；`third_party_assisted_pending_official` 110期；`historical_record_imported_not_individually_rechecked` 1544期。
+
+
+## 累计状态复算说明（2026-12-30）
+
+为消除历史批次汇总中的一组累计数偏差，已直接从CSV全部记录按状态重新计数，并同步修订2015年度结项及2016年已完成批次的累计数字。该修订不改变任何期号、开奖日期、开奖号码、来源链接或单期状态；以CSV逐行状态汇总为准。当前全库2106期：`official_verified` 452期；`third_party_assisted_pending_official` 110期；`historical_record_imported_not_individually_rechecked` 1544期。
