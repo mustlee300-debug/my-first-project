@@ -1809,3 +1809,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 536期；`third_party_assisted_pending_official` 180期；`historical_record_imported_not_individually_rechecked` 1390期。
+
+
+## 2017年度批量核验：第17091—17100期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批8期找到江苏体彩、云南体彩或浙江/上海体育彩票官方开奖公告并与CSV一致，升级为 `official_verified`；另2期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级8期
+- 2017091（2017-08-07）：01 05 07 16 19 + 03 12。江苏体彩网：https://www.js-lottery.com/cms/post-78809.html
+- 2017092（2017-08-09）：03 07 09 17 34 + 04 05。云南体彩网：https://yntc8.cn/news/2017081055766.html
+- 2017093（2017-08-12）：05 06 17 21 29 + 02 04。江苏体彩网：https://www.js-lottery.com/cms/post-78883.html
+- 2017096（2017-08-19）：03 07 09 17 28 + 04 12。江苏体彩网：https://www.js-lottery.com/cms/post-78990.html
+- 2017097（2017-08-21）：07 14 19 22 34 + 07 12。江苏体彩网：https://www.js-lottery.com/cms/post-79011.html
+- 2017098（2017-08-23）：06 09 17 30 35 + 10 11。浙江体育彩票网开奖公告（浙江日报PDF）：https://www.ttb0571.com/Img/2017/8/p20170825a7388747316d46efbebbd97da6d9360a.pdf#page=1
+- 2017099（2017-08-26）：08 09 17 18 24 + 03 07。上海体彩公报（文汇报PDF）：https://dzb.whb.cn/images/2017-08/27/3/30827.pdf#page=1
+- 2017100（2017-08-28）：02 05 18 19 31 + 01 09。江苏体彩网：https://www.js-lottery.com/cms/post-79110.html
+
+### 第三方辅助核对并更新2期
+- 2017094（2017-08-14）：03 05 08 29 33 + 04 08。映象网体彩频道历史开奖报道：https://www.hnr.cn/caipiao/yw/201708/t20170831_3004684.html
+- 2017095（2017-08-16）：15 32 33 34 35 + 03 12。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17095
+
+以上2期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增8期官方核验、2期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 544期；`third_party_assisted_pending_official` 182期；`historical_record_imported_not_individually_rechecked` 1380期。
