@@ -895,3 +895,21 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 ### 全库累计统计（2013—2026）
 全库2106期：`official_verified` 241期；`third_party_assisted_pending_official` 81期；`historical_record_imported_not_individually_rechecked` 1784期。
+
+
+## 2015年度批量核验：第15001—15010期（2026-12-30）
+
+本批10期均找到体彩官方站点/中国体彩网来源完整开奖号码记录。逐期比对期号、日期、前区5码和后区2码，均与CSV一致。15008期此前已标记官方核验，本批复核其官方公告；其余9期由未逐期复核升级为 `official_verified`。
+
+- 2015001（2015-01-03）：08 09 19 27 30 + 06 07。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-63934.html
+- 2015002（2015-01-05）：03 14 20 26 32 + 06 10。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-64018.html
+- 2015003（2015-01-07）：12 19 27 28 34 + 01 12。云南体彩网：https://yntc8.cn/news/2015010834810.html
+- 2015004（2015-01-10）：03 12 14 18 28 + 05 06。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-64073.html
+- 2015005（2015-01-12）：11 14 15 18 19 + 07 08。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-64109.html
+- 2015006（2015-01-14）：06 08 30 32 33 + 03 07。人民网转载中国体彩网官方开奖公告：https://caipiao.people.com.cn/n/2015/0115/c373276-26389672.html
+- 2015007（2015-01-17）：02 07 08 14 31 + 04 08。云南体彩网：https://yntc8.cn/news/2015011835000.html
+- 2015008（2015-01-19）：07 10 11 15 17 + 03 10。人民网转载中国体彩网官方开奖公告：https://caipiao.people.com.cn/n/2015/0120/c373276-26415523.html（本批复核，原状态已为官方核验）
+- 2015009（2015-01-21）：17 22 26 27 33 + 06 10。云南体彩网：https://yntc8.cn/news/2015012235102.html
+- 2015010（2015-01-24）：02 06 17 30 35 + 02 07。云南体彩网：https://yntc8.cn/news/2015012535186.html
+
+本批新增9期官方核验；15008期复核通过，不重复计数。未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 250期；`third_party_assisted_pending_official` 81期；`historical_record_imported_not_individually_rechecked` 1775期。
