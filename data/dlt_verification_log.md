@@ -1464,3 +1464,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 **特别冲突记录：** 浙江日报刊载的浙江体育彩票网开奖公告（https://www.ttb0571.com/Img/2016/9/p20160909f3e63c123bdb476eae6268da5887a010.pdf）在16099期后区列为“04 05”，而CSV及第三方历史表为“01 05”。由于官方材料与现有号码冲突，16099期不升级为官方核验，原始CSV号码暂不擅自修改，等待进一步官方凭证复核。
 
 本批新增5期官方核验、5期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 457期；`third_party_assisted_pending_official` 115期；`historical_record_imported_not_individually_rechecked` 1534期。
+
+
+## 2016年度批量核验：第16101—16110期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批6期找到国家体育总局/中国体彩网、省级体彩官方或标注浙江体育彩票网的完整号码公告并与CSV一致，升级为 `official_verified`；另4期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级6期
+- 2016101（2016-08-29）：04 06 28 33 35 + 07 12。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21193471/content.html
+- 2016103（2016-09-03）：05 14 20 23 29 + 03 11。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-73528.html
+- 2016105（2016-09-07）：08 11 31 34 35 + 01 02。云南体彩网：https://yntc8.cn/news/2016090848036.html
+- 2016107（2016-09-12）：02 06 19 24 26 + 04 06。云南体彩网：https://yntc8.cn/news/2016091348140.html
+- 2016108（2016-09-14）：10 17 22 23 25 + 07 09。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-73701.html
+- 2016109（2016-09-17）：03 25 28 31 34 + 11 12。浙江体育彩票网开奖公告（浙江日报PDF）：https://www.ttb0571.com/Img/2016/9/p201609190d7aa6a425c342a286fb8e25bce0fc4d.pdf#page=1
+
+### 第三方辅助核对并更新4期
+- 2016102（2016-08-31）：03 05 06 34 35 + 03 12。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/16102
+- 2016104（2016-09-05）：01 20 22 23 30 + 06 07。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/16104
+- 2016106（2016-09-10）：03 21 30 33 35 + 01 04。足彩网开奖公告转载页：https://news.zgzcw.com/dlt/zx_193.shtml
+- 2016110（2016-09-19）：07 20 21 23 30 + 07 10。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/16110
+
+以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 463期；`third_party_assisted_pending_official` 119期；`historical_record_imported_not_individually_rechecked` 1524期。
