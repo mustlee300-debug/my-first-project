@@ -1763,3 +1763,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上5期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增5期官方核验、5期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 526期；`third_party_assisted_pending_official` 170期；`historical_record_imported_not_individually_rechecked` 1410期。
+
+
+## 2017年度批量核验：第17071—17080期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批6期找到江苏体彩或国家体育总局完整号码公告并与CSV一致，升级为 `official_verified`；另4期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级6期
+- 2017071（2017-06-21）：01 04 11 14 33 + 05 07。江苏体彩网：https://www.js-lottery.com/cms/post-78089.html
+- 2017072（2017-06-24）：01 03 29 32 34 + 02 05。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21177135/content.html
+- 2017073（2017-06-26）：07 18 28 31 33 + 01 02。江苏体彩网：https://www.js-lottery.com/cms/post-78150.html
+- 2017074（2017-06-28）：08 10 11 13 17 + 08 11。江苏体彩网：https://www.js-lottery.com/cms/post-78186.html
+- 2017076（2017-07-03）：02 07 25 30 35 + 07 12。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-78278.html
+- 2017079（2017-07-10）：01 17 19 32 33 + 02 11。江苏体彩网：https://www.js-lottery.com/cms/post-78353.html
+
+### 第三方辅助核对并更新4期
+- 2017075（2017-07-01）：05 11 16 18 35 + 01 06。新浪体育历史开奖报道：https://sports.sina.com.cn/l/2017-07-01/doc-ifyhrxsk1533439.shtml
+- 2017077（2017-07-05）：01 03 04 25 31 + 06 09。唯彩看球历史开奖页：https://www.vipc.cn/result/dlt/17077
+- 2017078（2017-07-08）：04 05 27 31 34 + 03 06。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17078
+- 2017080（2017-07-12）：08 10 21 30 31 + 02 05。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17080
+
+以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 532期；`third_party_assisted_pending_official` 174期；`historical_record_imported_not_individually_rechecked` 1400期。
