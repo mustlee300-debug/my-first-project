@@ -441,3 +441,8 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 ## 2013年度追加官方来源核验（13149期）
 - 2013149（2013-12-21）：江苏省体育彩票管理中心官方报道明确列出完整开奖号码前区06 07 08 09 13、后区05 07，与仓库期号、日期、号码逐字段一致。来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-51377.html。
 - 本轮新增升级为 official_verified。
+
+
+## 2013年度官方公告交叉核验补录（13140期）
+- 2013140（2013-11-30）：云南省体彩中心网站报道明确列出前区01 12 17 26 28、后区01 06；与仓库日期及号码逐字段一致。来源：https://yntc8.cn/news/2013120126487.html。
+- 本期此前因江苏页面正文未能读取而暂缓升级；本轮找到云南体彩完整报道后，正式升级为 official_verified。
