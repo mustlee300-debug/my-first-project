@@ -1439,3 +1439,28 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 ## 累计状态复算说明（2026-12-30）
 
 为消除历史批次汇总中的一组累计数偏差，已直接从CSV全部记录按状态重新计数，并同步修订2015年度结项及2016年已完成批次的累计数字。该修订不改变任何期号、开奖日期、开奖号码、来源链接或单期状态；以CSV逐行状态汇总为准。当前全库2106期：`official_verified` 452期；`third_party_assisted_pending_official` 110期；`historical_record_imported_not_individually_rechecked` 1544期。
+
+
+## 2016年度批量核验：第16091—16100期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批5期找到国家体育总局/中国体彩网或省级体彩官方完整号码公告并与CSV一致，升级为 `official_verified`；另5期仅有第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级5期
+- 2016091（2016-08-06）：08 13 17 21 22 + 02 08。云南体彩网：https://yntc8.cn/news/2016080747332.html
+- 2016092（2016-08-08）：02 13 31 33 34 + 07 11。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-73586.html
+- 2016094（2016-08-13）：01 14 16 17 18 + 05 07。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21192858/content.html
+- 2016097（2016-08-20）：06 08 18 31 33 + 10 12。云南体彩网：https://yntc8.cn/news/2016082147624.html
+- 2016098（2016-08-22）：08 09 11 20 29 + 04 05。云南体彩网：https://yntc8.cn/news/2016082347700.html
+
+### 第三方辅助核对并更新5期
+- 2016093（2016-08-10）：01 08 14 30 35 + 06 07。
+- 2016095（2016-08-15）：08 12 18 19 21 + 03 06。
+- 2016096（2016-08-17）：01 06 08 12 21 + 05 10。
+- 2016099（2016-08-24）：03 04 12 14 27 + 01 05。
+- 2016100（2016-08-27）：08 12 19 26 30 + 02 12。
+
+以上5期日期及完整号码由壹彩网历史开奖表（16093、16095、16096、16099）和旺彩开奖页（16100）辅助核对：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history ；https://h5.wcssq.cn/detail/daletou/16100。未找到足以确认对应完整号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+**特别冲突记录：** 浙江日报刊载的浙江体育彩票网开奖公告（https://www.ttb0571.com/Img/2016/9/p20160909f3e63c123bdb476eae6268da5887a010.pdf）在16099期后区列为“04 05”，而CSV及第三方历史表为“01 05”。由于官方材料与现有号码冲突，16099期不升级为官方核验，原始CSV号码暂不擅自修改，等待进一步官方凭证复核。
+
+本批新增5期官方核验、5期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 457期；`third_party_assisted_pending_official` 115期；`historical_record_imported_not_individually_rechecked` 1534期。
