@@ -2087,10 +2087,10 @@ issue,date,front,back,source,verification_status
 2026129,2026-11-11,02 12 14 17 33,07 08,https://api.js-lottery.com/cms/post-148233.html,official_verified
 2026130,2026-11-14,01 07 11 27 29,02 06,https://api.js-lottery.com/cms/post-148247.html,official_verified
 2026131,2026-11-16,02 11 18 19 29,04 07,https://api.js-lottery.com/cms/post-148254.html,official_verified
-2026132,2026-11-18,02 09 16 26 35,06 11,https://pdf.sporttery.cn/33800/26132/26132.pdf,historical_record_imported_not_individually_rechecked
-2026133,2026-11-21,10 11 25 30 32,09 10,https://pdf.sporttery.cn/33800/26133/26133.pdf,historical_record_imported_not_individually_rechecked
-2026134,2026-11-23,04 15 17 24 31,06 09,Third-party historical archive; official verification pending,third_party_assisted_pending_official
-2026135,2026-11-25,01 08 20 24 33,03 04,Third-party historical archive; official verification pending,third_party_assisted_pending_official
+2026132,2026-11-18,02 09 16 26 35,06 11,https://api.js-lottery.com/cms/post-148272.html,official_verified
+2026133,2026-11-21,10 11 25 30 32,09 10,https://api.js-lottery.com/cms/post-148285.html,official_verified
+2026134,2026-11-23,04 15 17 24 31,06 09,https://api.js-lottery.com/cms/post-148300.html,official_verified
+2026135,2026-11-25,01 08 20 24 33,03 04,https://api.js-lottery.com/cms/post-148311.html,official_verified
 2026136,2026-11-28,01 12 24 28 32,01 08,https://api.js-lottery.com/cms/post-148328.html,official_verified
 2026137,2026-11-30,01 06 10 17 26,02 05,https://www.js-lottery.com/cms/post-148337.html,official_verified
 2026138,2026-12-02,05 06 08 17 19,06 08,https://api.js-lottery.com/cms/post-148358,official_verified
