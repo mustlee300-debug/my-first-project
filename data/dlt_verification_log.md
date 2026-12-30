@@ -228,3 +228,20 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 年度统计：2013年 41/153；2014年 0/154；2015年 3/153；2016—2025年 0期已官方核验；2026年 1/149。
 - 本轮另尝试按2013年130段期号检索江苏体彩网文章，未获得可用于批量确认的新结果；未将搜索不到的期次提升状态。
 
+## 2013年度批次追加核验（本轮继续）
+
+本轮新增10期，均由江苏体彩网官方站点文章明确列出期号及完整开奖号码；与CSV中的日期、前区、后区逐字段比对一致：
+
+- 2013052（2013-05-08）：01 02 10 29 31 + 01 10。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-47660.html
+- 2013053（2013-05-11）：13 31 33 34 35 + 05 07。https://www.js-lottery.com/xwzx/zdgz/cms/post-47697.html
+- 2013054（2013-05-13）：05 08 21 30 32 + 01 08。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-47721.html
+- 2013062（2013-06-01）：01 05 08 09 12 + 09 12。https://www.js-lottery.com/xwzx/zdgz/cms/post-48013.html
+- 2013068（2013-06-15）：10 17 27 34 35 + 05 07。https://www.js-lottery.com/xwzx/zdgz/cms/post-48208.html
+- 2013069（2013-06-17）：06 12 13 16 30 + 07 12。https://www.js-lottery.com/xwzx/zdgz/cms/post-48240.html
+- 2013070（2013-06-19）：09 12 18 21 29 + 01 08。https://www.js-lottery.com/xwzx/zdgz/cms/post-48278.html
+- 2013075（2013-07-01）：01 11 13 19 35 + 07 08。https://www.js-lottery.com/xwzx/zdgz/cms/post-48460.html
+- 2013081（2013-07-15）：07 09 15 17 23 + 02 07。https://www.js-lottery.com/xwzx/zdgz/cms/post-48691.html
+- 2013090（2013-08-05）：02 26 30 31 33 + 11 12。https://www.js-lottery.com/xwzx/zdgz/cms/post-49040.html
+
+本轮统计：全库2106期，官方核验54期，第三方辅助待官方复核15期，导入但未逐期复核2037期。2013年官方核验50/153期；2015年3/153期；2026年1/149期；其他年度目前0期。
+
