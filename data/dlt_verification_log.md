@@ -665,3 +665,21 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2014050（2014-05-03）：10 18 27 28 35 + 01 06。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-53658.html。官方站点文章记载第14050期开奖相关信息及完整号码。
 
 本批共新增8期官方核验、2期第三方辅助待官方确认；10期日期及号码均与CSV对应行一致。CSV已更新并提交。更新后全库2106期：official_verified 155期；third_party_assisted_pending_official 63期；historical_record_imported_not_individually_rechecked 1888期。2014年度累计官方核验37期、第三方辅助9期、未逐期复核108期。
+
+
+## 2014年度批量核验：第14051—14060期（2026-12-30）
+
+逐期比对CSV中的开奖日期、前区及后区号码：
+
+- 2014051（2014-05-05）：01 07 11 29 30 + 03 11。云南体彩网官方站：https://yntc8.cn/news/2014050629398.html，正文明确引用国家体彩中心公告及完整号码，标记 official_verified。
+- 2014052（2014-05-07）：14 19 21 24 30 + 02 07。现有可读证据为第三方历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history，标记第三方辅助待官方确认。
+- 2014053（2014-05-10）：02 11 17 27 30 + 03 04。江苏体彩网官方站：https://www.js-lottery.com/xwzx/zdgz/cms/post-53776.html，正文列出完整号码，标记 official_verified。
+- 2014054（2014-05-12）：02 03 20 25 34 + 01 12。现有可读证据为第三方历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history，标记第三方辅助待官方确认。
+- 2014055（2014-05-14）：04 23 26 27 35 + 10 11。云南体彩网官方站：https://yntc8.cn/news/2014051629862.html，正文列出完整号码，标记 official_verified。
+- 2014056（2014-05-17）：12 18 28 29 35 + 07 08。现有可读证据为第三方历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history，标记第三方辅助待官方确认。
+- 2014057（2014-05-19）：08 10 20 27 33 + 01 09。江苏体彩网官方站：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-53956.html，正文列出完整号码，标记 official_verified。
+- 2014058（2014-05-21）：09 15 22 24 26 + 02 07。江苏体彩网官方站：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-54237.html，正文明确列出完整号码，标记 official_verified。
+- 2014059（2014-05-24）：07 15 17 25 29 + 04 11。云南体彩网官方站：https://yntc8.cn/news/2014052530041.html，正文列出完整号码，标记 official_verified。
+- 2014060（2014-05-26）：12 22 29 30 34 + 05 11。现有可读证据为第三方历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history，标记第三方辅助待官方确认。
+
+本批新增6期官方核验、4期第三方辅助待官方确认。官方站点文章均含对应完整开奖号码，日期与CSV原始记录一致；第三方状态未升级。CSV已提交，等待回读核验。
