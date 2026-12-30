@@ -358,3 +358,12 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 本轮另检索2013年13041、13048、13051、13056、13058、13059等期。检索到的东方财富历史表及新浪等记录仅作为第三方辅助，不升级官方状态；13075、13081已在库中官方核验，不重复计数。
 - 本次新增官方核验：1期。全库回读统计：2106期；official_verified 79期；third_party_assisted_pending_official 22期；historical_record_imported_not_individually_rechecked 2005期。
 
+## 2014年度批量核验：年初第一批
+- 2014002（2014-01-04）：前区 01 12 21 24 29；后区 01 07。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-51653.html；与CSV逐字段一致，标记 official_verified。
+- 2014003（2014-01-06）：前区 07 11 13 21 33；后区 05 06。官方来源：https://yntc8.cn/news/2014010727191.html；与CSV逐字段一致，标记 official_verified。
+- 2014004（2014-01-08）：前区 07 10 19 27 28；后区 09 12。官方来源：https://yntc8.cn/news/2014011027235.html；与CSV逐字段一致，标记 official_verified。
+- 2014005（2014-01-11）：前区 15 17 18 29 33；后区 04 08。官方来源：https://yntc8.cn/news/2014011227271.html；与CSV逐字段一致，标记 official_verified。
+- 2014007（2014-01-15）：前区 08 11 14 21 32；后区 03 11。官方来源：https://yntc8.cn/news/2014011727378.html；与CSV逐字段一致，标记 official_verified。
+- 批次范围：2014年度年初期次14002—14007；14006尚未取得本轮可确认的官方完整号码公告，保持原状态。
+- 本批新增官方核验 5 期。全库回读：2106期；官方核验 84期；第三方辅助待官方确认 22期；尚未逐期复核 2000期。2014年度官方核验 6/154期。
+
