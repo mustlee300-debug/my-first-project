@@ -1215,3 +1215,25 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上2期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增8期官方核验、2期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 373期；`third_party_assisted_pending_official` 96期；`historical_record_imported_not_individually_rechecked` 1637期。
+
+
+## 2015年度收官核验：第15151—15153期（2026-12-30）
+
+2015年度最后3期逐期比对开奖日期、前区5码及后区2码：
+
+### 官方来源完整核验并升级2期
+- 2015152（2015-12-28）：04 05 22 29 35 + 02 11。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21207022/content.html
+- 2015153（2015-12-30）：01 07 22 27 33 + 02 11。云南体彩网：https://yntc8.cn/news/2015123142793.html
+
+### 第三方辅助核对并更新1期
+- 2015151（2015-12-26）：15 16 18 30 35 + 01 07。搜狐彩票历史开奖报道：https://caipiao.sohu.com/20151227/n432691284.shtml
+
+15151期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增2期官方核验、1期第三方辅助待官方确认；未修改开奖日期或号码。
+
+### 2015年度核验结项
+2015年共153期（15001—15153）。本年度已逐批检查全部期号并更新状态；各期分为官方已核验、第三方辅助待官方确认、尚未逐期复核三类，未将第三方来源冒充官方凭证。2015年度具体分布以CSV按年份和状态实时汇总为准。
+
+### 全库累计统计（2013—2026）
+全库2106期：`official_verified` 375期；`third_party_assisted_pending_official` 97期；`historical_record_imported_not_individually_rechecked` 1634期。
