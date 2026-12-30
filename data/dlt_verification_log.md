@@ -1989,4 +1989,4 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2016119（2016-10-10）：02 03 09 21 22 + 05 10。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21192024/content.html
 - 2016120（2016-10-12）：03 10 20 32 34 + 04 07。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21191751/content.html
 
-本批新增官方核验4期（将既有第三方辅助记录升级），另6期补强官方来源；未修改任何开奖日期或号码。按本批更新后的CSV状态计算，全库2106期：`official_verified` 467期；`third_party_assisted_pending_official` 115期；`historical_record_imported_not_individually_rechecked` 1524期。
+本批新增官方核验4期（将既有第三方辅助记录升级），另6期补强官方来源；未修改任何开奖日期或号码。按本批更新后的CSV状态计算，全库2106期：`official_verified` 582期；`third_party_assisted_pending_official` 197期；`historical_record_imported_not_individually_rechecked` 1327期。
