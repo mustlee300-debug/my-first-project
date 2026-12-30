@@ -749,3 +749,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上2期的期号、日期及完整号码与CSV一致，但本批未找到可读取且完整列出7个号码的体彩官方公告，故只标记为 `third_party_assisted_pending_official`。
 
 本批新增8期官方核验、2期第三方辅助待官方确认；没有修改原始开奖日期或号码。更新后全库2106期：`official_verified` 187期；`third_party_assisted_pending_official` 71期；`historical_record_imported_not_individually_rechecked` 1848期。2014年度累计官方核验69期、第三方辅助17期、未逐期复核68期。
+
+
+## 2014年度批量核验：第14091—14100期（2026-12-30）
+
+逐期核对开奖日期、前区5码及后区2码。第14094—14097期取得体彩官方站点完整开奖号码并与CSV一致；其余6期本批只找到第三方完整记录，未升级为官方核验。
+
+### 官方来源完整核验并升级4期
+- 2014094（2014-08-13）：13 14 24 25 34 + 04 07。云南体彩网：https://yntc8.cn/news/2014081331497.html
+- 2014095（2014-08-16）：06 22 30 31 34 + 05 06。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-55454.html
+- 2014096（2014-08-18）：03 07 21 23 31 + 05 10。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-55506.html
+- 2014097（2014-08-20）：03 15 20 21 23 + 07 09。云南体彩网：https://yntc8.cn/news/2014082131651.html
+
+### 第三方辅助核对并更新6期
+- 2014091（2014-08-06）：10 16 18 29 32 + 02 07。新浪历史开奖报道：https://sports.sina.com.cn/l/2014-08-06/21337281275.shtml
+- 2014092（2014-08-09）：02 18 27 30 32 + 05 11。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/14092
+- 2014093（2014-08-11）：03 08 30 32 34 + 09 11。新浪历史开奖报道：https://sports.sina.com.cn/l/2014-08-13/09197289698.shtml
+- 2014098（2014-08-23）：16 18 22 25 35 + 03 10。新浪历史开奖报道：https://sports.sina.com.cn/l/2014-08-23/21317304600.shtml
+- 2014099（2014-08-25）：15 21 22 23 33 + 01 07。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/14099
+- 2014100（2014-08-27）：02 04 08 12 35 + 01 07。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/14100
+
+以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，状态仅更新为 `third_party_assisted_pending_official`。
+
+本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 191期；`third_party_assisted_pending_official` 77期；`historical_record_imported_not_individually_rechecked` 1838期。2014年度累计官方核验73期、第三方辅助23期、未逐期复核58期。
