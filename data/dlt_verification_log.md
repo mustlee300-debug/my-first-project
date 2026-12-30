@@ -1901,3 +1901,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 566期；`third_party_assisted_pending_official` 190期；`historical_record_imported_not_individually_rechecked` 1350期。
+
+
+## 2017年度批量核验：第17131—17140期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批4期找到江苏体彩或云南体彩完整号码公告并与CSV一致，升级为 `official_verified`；另6期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级4期
+- 2017133（2017-11-13）：15 17 19 32 33 + 01 03。江苏体彩网：https://www.js-lottery.com/cms/post-80544.html
+- 2017134（2017-11-15）：07 18 19 32 34 + 02 10。云南体彩网：https://yntc8.cn/news/2017111658236.html
+- 2017135（2017-11-18）：01 12 15 19 22 + 02 04。江苏体彩网：https://www.js-lottery.com/cms/post-80624.html
+- 2017139（2017-11-27）：02 06 19 25 32 + 09 12。云南体彩网：https://yntc8.cn/news/2017112858526.html
+
+### 第三方辅助核对并更新6期
+- 2017131（2017-11-08）：03 05 08 19 34 + 01 12。新浪体育历史开奖报道：https://sports.sina.com.cn/l/2017-11-08/doc-ifynnnse0049517.shtml
+- 2017132（2017-11-11）：11 17 23 26 27 + 01 10。壹彩网历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history
+- 2017136（2017-11-20）：01 11 20 21 22 + 03 04。新浪体育历史开奖报道：https://sports.sina.com.cn/l/2017-11-20/doc-ifynwxum7536721.shtml
+- 2017137（2017-11-22）：01 20 22 28 29 + 05 07。东方财富网历史开奖页：https://caipiao.eastmoney.com/Result/History/dlt?page=28
+- 2017138（2017-11-25）：04 07 09 20 25 + 02 11。东方财富网历史开奖页：https://caipiao.eastmoney.com/Result/History/dlt?page=28
+- 2017140（2017-11-29）：10 16 25 26 29 + 01 05。东方财富网历史开奖页：https://caipiao.eastmoney.com/Result/History/dlt?page=28
+
+以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 570期；`third_party_assisted_pending_official` 196期；`historical_record_imported_not_individually_rechecked` 1340期。
