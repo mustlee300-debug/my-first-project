@@ -258,3 +258,45 @@
 
 - 总计2106期；官方核验805期；第三方辅助待官方328期；历史导入未逐期复核973期。
 - 本批主CSV提交：`ba2a806b177aedec6ee3b32919ca7c3a66357abb`。
+
+# 100期官方核验阶段报告（第1个百期）
+
+**报告口径：** 以主CSV基线提交 `ba2a806b177aedec6ee3b32919ca7c3a66357abb` 为起点，本阶段新增官方核验恰好100期。逐期核对期号、开奖日期、前区5码、后区2码，均与江苏体彩网官方公告/官方历史开奖数据一致；写入CSV后重新读取，100条状态及来源字段复读通过。未使用第三方来源替代官方证据。
+
+## 本百期新增期号及官方出处
+
+**2020年（1期）**：[20005](https://www.js-lottery.com/cms/post-89693.html)
+
+**2023年（1期）**：[23006](https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-137351.html)
+
+**2024年（13期）**：[24007](https://www.js-lottery.com/cms/post-140569.html)、[24008](https://www.js-lottery.com/cms/post-140586.html)、[24009](https://www.js-lottery.com/cms/post-140609.html)、[24010](https://www.js-lottery.com/cms/post-140620.html)、[24011](https://www.js-lottery.com/cms/post-140640.html)、[24012](https://www.js-lottery.com/cms/post-140661.html)、[24013](https://api.js-lottery.com/cms/post-140677.html)、[24014](https://www.js-lottery.com/cms/post-140687.html)、[24015](https://www.js-lottery.com/cms/post-140719.html)、[24016](https://www.js-lottery.com/cms/post-140739.html)、[24017](https://www.js-lottery.com/cms/post-140764.html)、[24018](https://www.js-lottery.com/cms/post-140795.html)、[24020](https://www.js-lottery.com/cms/post-140838.html)
+
+**2025年（29期）**：[25007](https://api.js-lottery.com/cms/post-143525.html)、[25008](https://api.js-lottery.com/cms/post-143547.html)、[25009](https://api.js-lottery.com/cms/post-143555.html)、[25010](https://api.js-lottery.com/cms/post-143585.html)、[25011](https://api.js-lottery.com/cms/post-143610.html)、[25013](https://www.js-lottery.com/cms/post-143680.html)、[25016](https://www.js-lottery.com/cms/post-143733.html)、[25017](https://www.js-lottery.com/cms/post-143754.html)、[25018](https://api.js-lottery.com/cms/post-143777.html)、[25019](https://api.js-lottery.com/cms/post-143792.html)、[25020](https://api.js-lottery.com/cms/post-143814.html)、[25021](https://www.js-lottery.com/cms/post-143856.html)、[25022](https://www.js-lottery.com/cms/post-143867.html)、[25023](https://www.js-lottery.com/cms/post-143890.html)、[25025](https://www.js-lottery.com/cms/post-143936.html)、[25027](https://www.js-lottery.com/cms/post-143985.html)、[25028](https://api.js-lottery.com/cms/post-144005.html)、[25029](https://www.js-lottery.com/cms/post-144018.html)、[25031](https://api.js-lottery.com/cms/post-144064.html)、[25032](https://www.js-lottery.com/cms/post-144082.html)、[25033](https://www.js-lottery.com/cms/post-144113.html)、[25035](https://api.js-lottery.com/cms/post-144154.html)、[25036](https://api.js-lottery.com/cms/post-144174.html)、[25037](https://api.js-lottery.com/cms/post-144183.html)、[25041](https://api.js-lottery.com/cms/post-144257.html)、[25044](https://api.js-lottery.com/cms/post-144325.html)、[25046](https://www.js-lottery.com/cms/post-144364.html)、[25047](https://www.js-lottery.com/cms/post-144385.html)、[25048](https://www.js-lottery.com/cms/post-144396.html)
+
+**2026年（56期）**：[26001](https://api.js-lottery.com/cms/post-146203.html)、[26002](https://www.js-lottery.com/cms/post-146218.html)、[26003](https://api.js-lottery.com/cms/post-146226.html)、[26004](https://www.js-lottery.com/cms/post-146244.html)、[26005](https://api.js-lottery.com/cms/post-146260.html)、[26006](https://www.js-lottery.com/cms/post-146270.html)、[26007](https://www.js-lottery.com/cms/post-146283.html)、[26008](https://www.js-lottery.com/cms/post-146297.html)、[26009](https://www.js-lottery.com/cms/post-146314.html)、[26010](https://www.js-lottery.com/cms/post-146331.html)、[26011](https://www.js-lottery.com/cms/post-146343.html)、[26012](https://www.js-lottery.com/cms/post-146362.html)、[26013](https://api.js-lottery.com/cms/post-146376.html)、[26015](https://www.js-lottery.com/cms/post-146394.html)、[26016](https://www.js-lottery.com/cms/post-146412.html)、[26017](https://api.js-lottery.com/cms/post-146427.html)、[26018](https://www.js-lottery.com/cms/post-146443.html)、[26019](https://www.js-lottery.com/cms/post-146491.html)、[26020](https://api.js-lottery.com/cms/post-146512.html)、[26021](https://api.js-lottery.com/cms/post-146521.html)、[26022](https://www.js-lottery.com/cms/post-146537.html)、[26023](https://www.js-lottery.com/cms/post-146552.html)、[26025](https://api.js-lottery.com/cms/post-146584.html)、[26026](https://www.js-lottery.com/cms/post-146601.html)、[26027](https://api.js-lottery.com/cms/post-146608.html)、[26028](https://www.js-lottery.com/cms/post-146619.html)、[26029](https://api.js-lottery.com/cms/post-146636.html)、[26030](https://www.js-lottery.com/cms/post-146646.html)、[26031](https://api.js-lottery.com/cms/post-146664.html)、[26032](https://www.js-lottery.com/cms/post-146689.html)、[26033](https://api.js-lottery.com/cms/post-146703.html)、[26034](https://api.js-lottery.com/cms/post-146715.html)、[26035](https://www.js-lottery.com/cms/post-146739.html)、[26036](https://api.js-lottery.com/cms/post-146748.html)、[26037](https://www.js-lottery.com/cms/post-146770.html)、[26038](https://api.js-lottery.com/cms/post-146785.html)、[26039](https://www.js-lottery.com/cms/post-146796.html)、[26040](https://api.js-lottery.com/cms/post-146808.html)、[26041](https://www.js-lottery.com/cms/post-146824.html)、[26042](https://www.js-lottery.com/cms/post-146836.html)、[26043](https://api.js-lottery.com/cms/post-146854.html)、[26044](https://www.js-lottery.com/cms/post-146875.html)、[26045](https://api.js-lottery.com/cms/post-146892.html)、[26046](https://www.js-lottery.com/cms/post-146903.html)、[26047](https://www.js-lottery.com/cms/post-146922.html)、[26053](https://www.js-lottery.com/cms/post-147005.html)、[26054](https://www.js-lottery.com/cms/post-147019.html)、[26056](https://www.js-lottery.com/cms/post-147053.html)、[26057](https://www.js-lottery.com/cms/post-147068.html)、[26058](https://www.js-lottery.com/cms/post-147096.html)、[26059](https://www.js-lottery.com/cms/post-147112.html)、[26061](https://www.js-lottery.com/cms/post-147150.html)、[26136](https://api.js-lottery.com/cms/post-148328.html)、[26137](https://www.js-lottery.com/cms/post-148337.html)、[26138](https://api.js-lottery.com/cms/post-148358)、[26139](https://api.js-lottery.com/cms/post-148370.html)
+
+## 更新后全库年度状态
+
+| 年份 | 总期数 | 官方核验 | 第三方辅助待官方 | 历史导入未逐期复核 |
+|---|---:|---:|---:|---:|
+| 2013 | 153 | 115 | 38 | 0 |
+| 2014 | 154 | 129 | 21 | 4 |
+| 2015 | 153 | 138 | 15 | 0 |
+| 2016 | 154 | 129 | 25 | 0 |
+| 2017 | 153 | 90 | 63 | 0 |
+| 2018 | 154 | 130 | 24 | 0 |
+| 2019 | 150 | 14 | 136 | 0 |
+| 2020 | 134 | 9 | 0 | 125 |
+| 2021 | 150 | 16 | 0 | 134 |
+| 2022 | 150 | 6 | 0 | 144 |
+| 2023 | 150 | 7 | 0 | 143 |
+| 2024 | 152 | 21 | 0 | 131 |
+| 2025 | 150 | 35 | 0 | 115 |
+| 2026 | 149 | 66 | 2 | 81 |
+
+- 全库记录：2106期。
+- 官方核验：905期；较本阶段基线805期新增100期。
+- 第三方辅助待官方：324期。
+- 历史导入未逐期复核：877期。
+- 本阶段100期跨年度分布：2020年1期；2023年1期；2024年13期；2025年29期；2026年56期。
+- 本阶段最后一次主CSV提交：`23fa91ab9ea73c45f0860bf01dd91800af241f45`。
