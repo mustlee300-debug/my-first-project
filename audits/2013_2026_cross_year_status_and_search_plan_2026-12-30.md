@@ -300,3 +300,144 @@
 - 历史导入未逐期复核：877期。
 - 本阶段100期跨年度分布：2020年1期；2023年1期；2024年13期；2025年29期；2026年56期。
 - 本阶段最后一次主CSV提交：`23fa91ab9ea73c45f0860bf01dd91800af241f45`。
+
+
+# 100期官方核验阶段报告（第2个百期，跨年度批次）
+
+**核验基线：** 主CSV提交 `23fa91ab9ea73c45f0860bf01dd91800af241f45`（官方核验905期）。与当前主CSV逐期比较后，新增官方核验 **103期**，已超过100期报告阈值。期间仓库中有并行批次写入，因此本报告按基线差异实报103期，不人为截断；超过阈值的部分计入下一批的起点，不重复统计。
+
+**核验口径：** 逐期检查期号、开奖日期、前区5码、后区2码及官方来源URL；只有官方体彩公告/官方历史开奖数据明确展示完整号码并与CSV字段一致才计入官方核验。更新后已重新读取主CSV并核对记录状态及来源字段。第三方或历史导入数据不计入本批。
+
+## 本批新增官方核验记录
+
+| 期号 | 开奖日期 | 前区5码 | 后区2码 | 官方出处 |
+|---|---|---|---|---|
+| 2025006 | 2025-01-13 | 03 04 13 19 35 | 03 10 | [官方公告](https://www.js-lottery.com/xwzx/zdgz/cms/post-143519.html) |
+| 2025012 | 2025-02-08 | 02 18 19 21 25 | 02 11 | [官方公告](https://www.js-lottery.com/xwzx/zdgz/cms/post-143689.html) |
+| 2025030 | 2025-03-22 | 03 09 14 24 28 | 06 07 | [官方公告](https://www.js-lottery.com/xwzx/zdgz/cms/post-144141.html) |
+| 2025034 | 2025-03-31 | 04 15 22 28 33 | 06 08 | [官方公告](https://www.js-lottery.com/xwzx/zdgz/cms/post-144141.html) |
+| 2025038 | 2025-04-09 | 07 08 20 26 34 | 08 09 | [官方公告](https://api.js-lottery.com/cms/post-144197.html) |
+| 2025039 | 2025-04-12 | 03 07 14 15 19 | 06 10 | [官方公告](https://api.js-lottery.com/cms/post-144214.html) |
+| 2025040 | 2025-04-14 | 02 08 16 31 32 | 04 12 | [官方公告](https://www.js-lottery.com/cms/post-144230.html) |
+| 2025049 | 2025-05-05 | 09 20 22 29 34 | 03 08 | [官方公告](https://api.js-lottery.com/cms/post-144403.html) |
+| 2025050 | 2025-05-07 | 15 18 20 21 34 | 04 10 | [官方公告](https://www.js-lottery.com/cms/post-144430.html) |
+| 2025051 | 2025-05-10 | 02 04 13 29 31 | 05 12 | [官方公告](https://api.js-lottery.com/cms/post-144457.html) |
+| 2025052 | 2025-05-12 | 02 04 11 29 30 | 02 08 | [官方公告](https://api.js-lottery.com/cms/post-144465.html) |
+| 2025053 | 2025-05-14 | 14 23 29 30 33 | 06 12 | [官方公告](https://api.js-lottery.com/cms/post-144490.html) |
+| 2025054 | 2025-05-17 | 03 12 16 21 29 | 01 02 | [官方公告](https://www.js-lottery.com/cms/post-144504.html) |
+| 2025055 | 2025-05-19 | 08 10 25 29 30 | 01 02 | [官方公告](https://www.js-lottery.com/cms/post-144521.html) |
+| 2025056 | 2025-05-21 | 12 15 28 29 32 | 08 11 | [官方公告](https://www.js-lottery.com/cms/post-144549.html) |
+| 2025057 | 2025-05-24 | 09 10 11 12 29 | 01 10 | [官方公告](https://www.js-lottery.com/cms/post-144577.html) |
+| 2025058 | 2025-05-26 | 06 11 15 21 23 | 01 07 | [官方公告](https://www.js-lottery.com/cms/post-144593.html) |
+| 2025059 | 2025-05-28 | 03 09 10 11 26 | 01 02 | [官方公告](https://api.js-lottery.com/cms/post-144614.html) |
+| 2025060 | 2025-05-31 | 12 14 19 33 34 | 01 07 | [官方公告](https://www.js-lottery.com/cms/post-144645.html) |
+| 2025061 | 2025-06-02 | 02 11 16 23 28 | 05 10 | [官方公告](https://www.js-lottery.com/cms/post-144650.html) |
+| 2025062 | 2025-06-04 | 14 20 27 28 29 | 06 10 | [官方公告](https://www.js-lottery.com/cms/post-144683.html) |
+| 2025063 | 2025-06-07 | 05 18 26 29 32 | 07 10 | [官方公告](https://api.js-lottery.com/cms/post-144708.html) |
+| 2025064 | 2025-06-09 | 05 10 18 20 34 | 01 08 | [官方公告](https://api.js-lottery.com/cms/post-144723.html) |
+| 2025065 | 2025-06-11 | 07 25 32 33 35 | 04 09 | [官方公告](https://api.js-lottery.com/cms/post-144741.html) |
+| 2025066 | 2025-06-14 | 15 18 27 28 34 | 03 06 | [官方公告](https://api.js-lottery.com/cms/post-144769.html) |
+| 2025067 | 2025-06-16 | 06 10 12 21 22 | 01 06 | [官方公告](https://www.js-lottery.com/cms/post-144793.html) |
+| 2025068 | 2025-06-18 | 01 04 17 20 22 | 04 10 | [官方公告](https://www.js-lottery.com/cms/post-144825.html) |
+| 2025069 | 2025-06-21 | 04 06 07 33 34 | 09 10 | [官方公告](https://api.js-lottery.com/cms/post-144849.html) |
+| 2025070 | 2025-06-23 | 08 09 15 20 22 | 04 12 | [官方公告](https://api.js-lottery.com/cms/post-144858.html) |
+| 2025071 | 2025-06-25 | 01 08 25 31 33 | 05 11 | [官方公告](https://www.js-lottery.com/cms/post-144879.html) |
+| 2025072 | 2025-06-28 | 04 07 15 24 29 | 01 04 | [官方公告](https://api.js-lottery.com/cms/post-144899.html) |
+| 2025073 | 2025-06-30 | 01 04 17 33 34 | 03 09 | [官方公告](https://www.js-lottery.com/cms/post-144910.html) |
+| 2025075 | 2025-07-05 | 08 12 16 19 35 | 06 09 | [官方公告](https://www.js-lottery.com/cms/post-144947.html) |
+| 2025076 | 2025-07-07 | 11 18 22 25 29 | 04 12 | [官方公告](https://www.js-lottery.com/cms/post-144960.html) |
+| 2025077 | 2025-07-09 | 12 14 16 19 28 | 01 04 | [官方公告](https://www.js-lottery.com/cms/post-144987.html) |
+| 2025078 | 2025-07-12 | 07 10 15 21 24 | 05 06 | [官方公告](https://www.js-lottery.com/cms/post-145000.html) |
+| 2025079 | 2025-07-14 | 02 14 32 34 35 | 05 11 | [官方公告](https://www.js-lottery.com/cms/post-145010.html) |
+| 2025080 | 2025-07-16 | 09 10 18 22 24 | 03 12 | [官方公告](https://api.js-lottery.com/cms/post-145021.html) |
+| 2025081 | 2025-07-19 | 01 04 06 15 18 | 02 03 | [官方公告](https://www.js-lottery.com/cms/post-145042.html) |
+| 2025082 | 2025-07-21 | 02 03 04 12 26 | 01 08 | [官方公告](https://www.js-lottery.com/cms/post-145063.html) |
+| 2025083 | 2025-07-23 | 12 17 18 20 34 | 02 05 | [官方公告](https://www.js-lottery.com/cms/post-145079.html) |
+| 2026014 | 2026-02-02 | 16 18 23 34 35 | 01 06 | [官方公告](https://api.js-lottery.com/cms/post-146384.html) |
+| 2026048 | 2026-05-04 | 11 17 20 23 35 | 01 10 | [官方公告](https://www.js-lottery.com/cms/post-146927.html) |
+| 2026049 | 2026-05-06 | 01 06 14 15 17 | 02 03 | [官方公告](https://api.js-lottery.com/cms/post-146941.html) |
+| 2026050 | 2026-05-09 | 06 10 14 23 33 | 08 10 | [官方公告](https://www.js-lottery.com/cms/post-146958.html) |
+| 2026051 | 2026-05-11 | 13 18 28 32 33 | 02 11 | [官方公告](https://www.js-lottery.com/cms/post-146982.html) |
+| 2026052 | 2026-05-13 | 02 03 20 28 33 | 02 12 | [官方公告](https://www.js-lottery.com/cms/post-146994.html) |
+| 2026062 | 2026-06-06 | 07 15 20 24 29 | 04 10 | [官方公告](https://www.js-lottery.com/cms/post-147172.html) |
+| 2026063 | 2026-06-08 | 03 15 20 29 31 | 01 12 | [官方公告](https://www.js-lottery.com/cms/post-147186.html) |
+| 2026065 | 2026-06-13 | 04 11 12 13 25 | 04 08 | [官方公告](https://www.js-lottery.com/cms/post-147227.html) |
+| 2026067 | 2026-06-17 | 06 16 18 19 28 | 07 11 | [官方公告](https://www.js-lottery.com/cms/post-147266.html) |
+| 2026068 | 2026-06-20 | 03 11 12 21 22 | 06 10 | [官方公告](https://www.js-lottery.com/cms/post-147288.html) |
+| 2026069 | 2026-06-22 | 12 19 21 24 29 | 03 10 | [官方公告](https://www.js-lottery.com/cms/post-147301.html) |
+| 2026070 | 2026-06-24 | 04 05 15 21 32 | 02 11 | [官方公告](https://www.js-lottery.com/cms/post-147319.html) |
+| 2026071 | 2026-06-27 | 05 13 22 26 32 | 02 03 | [官方公告](https://www.js-lottery.com/cms/post-147338.html) |
+| 2026072 | 2026-06-29 | 01 13 26 29 30 | 09 11 | [官方公告](https://api.js-lottery.com/cms/post-147357.html) |
+| 2026074 | 2026-07-04 | 01 04 10 23 25 | 01 12 | [官方公告](https://www.js-lottery.com/cms/post-147392.html) |
+| 2026075 | 2026-07-06 | 01 06 16 18 26 | 04 10 | [官方公告](https://www.js-lottery.com/cms/post-147411.html) |
+| 2026076 | 2026-07-08 | 15 20 27 28 35 | 02 11 | [官方公告](https://www.js-lottery.com/cms/post-147422.html) |
+| 2026077 | 2026-07-11 | 04 14 19 24 27 | 06 07 | [官方公告](https://www.js-lottery.com/cms/post-147444.html) |
+| 2026079 | 2026-07-15 | 06 08 23 26 27 | 05 12 | [官方公告](https://www.js-lottery.com/cms/post-147467.html) |
+| 2026080 | 2026-07-18 | 05 10 15 21 23 | 07 08 | [官方公告](https://www.js-lottery.com/cms/post-147484.html) |
+| 2026081 | 2026-07-20 | 08 16 18 24 34 | 09 12 | [官方公告](https://www.js-lottery.com/cms/post-147499.html) |
+| 2026089 | 2026-08-08 | 03 07 12 14 26 | 05 11 | [官方公告](https://www.js-lottery.com/cms/post-147661.html) |
+| 2026090 | 2026-08-10 | 09 14 17 19 24 | 02 09 | [官方公告](https://api.js-lottery.com/cms/post-147673.html) |
+| 2026092 | 2026-08-15 | 12 16 19 29 33 | 07 09 | [官方公告](https://www.js-lottery.com/cms/post-147706.html) |
+| 2026093 | 2026-08-17 | 08 10 22 26 29 | 03 10 | [官方公告](https://www.js-lottery.com/cms/post-147719.html) |
+| 2026094 | 2026-08-19 | 05 14 15 17 33 | 01 07 | [官方公告](https://www.js-lottery.com/cms/post-147730.html) |
+| 2026095 | 2026-08-22 | 04 06 08 10 14 | 04 05 | [官方公告](https://www.js-lottery.com/cms/post-147744.html) |
+| 2026096 | 2026-08-24 | 08 09 10 11 25 | 04 12 | [官方公告](https://www.js-lottery.com/cms/post-147760.html) |
+| 2026098 | 2026-08-29 | 07 09 18 19 21 | 02 09 | [官方公告](https://www.js-lottery.com/cms/post-147787.html) |
+| 2026099 | 2026-08-31 | 02 17 20 29 33 | 08 09 | [官方公告](https://www.js-lottery.com/cms/post-147803.html) |
+| 2026101 | 2026-09-05 | 09 11 18 26 33 | 09 11 | [官方公告](https://www.js-lottery.com/cms/post-147828.html) |
+| 2026103 | 2026-09-09 | 03 16 17 32 35 | 02 12 | [官方公告](https://www.js-lottery.com/cms/post-147855.html) |
+| 2026104 | 2026-09-12 | 01 06 14 15 26 | 08 09 | [官方公告](https://www.js-lottery.com/cms/post-147869.html) |
+| 2026105 | 2026-09-14 | 10 14 30 33 34 | 09 12 | [官方公告](https://www.js-lottery.com/cms/post-147889.html) |
+| 2026107 | 2026-09-19 | 02 05 07 14 22 | 04 10 | [官方公告](https://www.js-lottery.com/cms/post-147915.html) |
+| 2026108 | 2026-09-21 | 01 05 07 21 35 | 01 04 | [官方公告](https://www.js-lottery.com/cms/post-147937.html) |
+| 2026109 | 2026-09-23 | 12 14 16 27 34 | 04 08 | [官方公告](https://www.js-lottery.com/cms/post-147953.html) |
+| 2026110 | 2026-09-26 | 03 24 25 26 35 | 07 09 | [官方公告](https://www.js-lottery.com/cms/post-147965.html) |
+| 2026111 | 2026-09-28 | 10 11 17 26 29 | 01 03 | [官方公告](https://api.js-lottery.com/cms/post-147976.html) |
+| 2026112 | 2026-09-30 | 01 03 05 10 22 | 03 09 | [官方公告](https://www.js-lottery.com/cms/post-147994.html) |
+| 2026113 | 2026-10-05 | 02 04 06 10 11 | 01 10 | [官方公告](https://api.js-lottery.com/cms/post-147999.html) |
+| 2026114 | 2026-10-07 | 08 12 15 29 30 | 09 12 | [官方公告](https://www.js-lottery.com/cms/post-148006.html) |
+| 2026115 | 2026-10-10 | 12 20 32 33 35 | 06 07 | [官方公告](https://www.js-lottery.com/cms/post-148030.html) |
+| 2026116 | 2026-10-12 | 09 18 22 25 35 | 01 10 | [官方公告](https://www.js-lottery.com/cms/post-148040) |
+| 2026117 | 2026-10-14 | 04 13 19 29 31 | 02 12 | [官方公告](https://www.js-lottery.com/cms/post-148054.html) |
+| 2026119 | 2026-10-19 | 03 06 20 24 32 | 04 07 | [官方公告](https://api.js-lottery.com/cms/post-148095.html) |
+| 2026120 | 2026-10-21 | 01 06 10 15 32 | 03 04 | [官方公告](https://www.js-lottery.com/cms/post-148104.html) |
+| 2026121 | 2026-10-24 | 06 08 19 24 25 | 01 08 | [官方公告](https://www.js-lottery.com/cms/post-148123.html) |
+| 2026122 | 2026-10-26 | 02 14 21 22 24 | 02 12 | [官方公告](https://www.js-lottery.com/cms/post-148130.html) |
+| 2026123 | 2026-10-28 | 13 18 19 20 28 | 09 11 | [官方公告](https://api.js-lottery.com/cms/post-148153.html) |
+| 2026125 | 2026-11-02 | 12 13 23 25 29 | 07 10 | [官方公告](https://www.js-lottery.com/cms/post-148183.html) |
+| 2026126 | 2026-11-04 | 05 11 17 25 34 | 04 06 | [官方公告](https://api.js-lottery.com/cms/post-148195.html) |
+| 2026127 | 2026-11-07 | 05 06 17 18 27 | 03 12 | [官方公告](https://api.js-lottery.com/cms/post-148210.html) |
+| 2026128 | 2026-11-09 | 03 13 20 25 34 | 09 12 | [官方公告](https://api.js-lottery.com/cms/post-148224.html) |
+| 2026129 | 2026-11-11 | 02 12 14 17 33 | 07 08 | [官方公告](https://api.js-lottery.com/cms/post-148233.html) |
+| 2026130 | 2026-11-14 | 01 07 11 27 29 | 02 06 | [官方公告](https://api.js-lottery.com/cms/post-148247.html) |
+| 2026131 | 2026-11-16 | 02 11 18 19 29 | 04 07 | [官方公告](https://api.js-lottery.com/cms/post-148254.html) |
+| 2026132 | 2026-11-18 | 02 09 16 26 35 | 06 11 | [官方公告](https://api.js-lottery.com/cms/post-148272.html) |
+| 2026133 | 2026-11-21 | 10 11 25 30 32 | 09 10 | [官方公告](https://api.js-lottery.com/cms/post-148285.html) |
+| 2026134 | 2026-11-23 | 04 15 17 24 31 | 06 09 | [官方公告](https://api.js-lottery.com/cms/post-148300.html) |
+| 2026135 | 2026-11-25 | 01 08 20 24 33 | 03 04 | [官方公告](https://api.js-lottery.com/cms/post-148311.html) |
+
+## 当前年度状态（主CSV复读）
+
+| 年份 | 总期数 | 官方核验 | 第三方辅助待官方 | 历史导入未逐期复核 |
+|---|---:|---:|---:|---:|
+| 2013 | 153 | 115 | 38 | 0 |
+| 2014 | 154 | 129 | 21 | 4 |
+| 2015 | 153 | 138 | 15 | 0 |
+| 2016 | 154 | 129 | 25 | 0 |
+| 2017 | 153 | 90 | 63 | 0 |
+| 2018 | 154 | 130 | 24 | 0 |
+| 2019 | 150 | 14 | 136 | 0 |
+| 2020 | 134 | 9 | 0 | 125 |
+| 2021 | 150 | 16 | 0 | 134 |
+| 2022 | 150 | 6 | 0 | 144 |
+| 2023 | 150 | 7 | 0 | 143 |
+| 2024 | 152 | 21 | 0 | 131 |
+| 2025 | 150 | 76 | 0 | 74 |
+| 2026 | 149 | 128 | 0 | 21 |
+
+- 全库记录：2106期。
+- 官方核验：1008期（47.86%）。
+- 第三方辅助待官方：322期。
+- 历史导入未逐期复核：776期。
+- 本报告基线官方核验：905期；本批新增：103期。
+- 当前主CSV提交：`096638db8a3866bcd67f3ccfb22dcdf0e1742946`（本次报告提交后仍需以实际复读的最新提交为准）。
