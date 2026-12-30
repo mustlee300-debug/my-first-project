@@ -1018,3 +1018,21 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2015060（2015-05-27）：16 24 25 26 33 + 04 11。云南体彩网：https://yntc8.cn/news/2015052837758.html
 
 本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 294期；`third_party_assisted_pending_official` 85期；`historical_record_imported_not_individually_rechecked` 1727期。
+
+
+## 2015年度批量核验：第15061—15070期（2026-12-30）
+
+本批10期均找到体彩官方中心/省级体彩官方完整号码公告或官方转载开奖公告。逐期比对期号、开奖日期、前区5码及后区2码，全部与CSV一致，升级为 `official_verified`：
+
+- 2015061（2015-05-30）：06 07 08 16 22 + 02 10。云南体彩网：https://yntc8.cn/news/2015053137813.html
+- 2015062（2015-06-01）：06 07 13 14 15 + 01 04。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-66493.html
+- 2015063（2015-06-03）：01 04 06 34 35 + 02 04。人民网转载中国体彩网官方开奖公告：https://caipiao.people.com.cn/n/2015/0604/c373276-27103268.html
+- 2015064（2015-06-06）：02 08 20 28 31 + 07 10。云南体彩网：https://yntc8.cn/news/2015060737952.html
+- 2015065（2015-06-08）：04 05 07 13 35 + 08 11。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-66606.html
+- 2015066（2015-06-10）：01 03 07 13 29 + 02 10。浙江日报刊载体彩大乐透官方开奖公告（标注浙江体育彩票网）：https://zjrb.zjol.com.cn/html/2015-06/11/content_2884130.htm?div=-1
+- 2015067（2015-06-13）：04 10 18 24 27 + 04 11。云南体彩网：https://yntc8.cn/news/2015061438077.html
+- 2015068（2015-06-15）：02 03 20 31 35 + 04 08。云南体彩网：https://yntc8.cn/news/2015061638114.html
+- 2015069（2015-06-17）：02 09 11 22 25 + 01 07。云南体彩网：https://yntc8.cn/news/2015061738159.html
+- 2015070（2015-06-20）：03 09 12 17 18 + 04 12。云南体彩网：https://yntc8.cn/news/2015062138221.html
+
+本批新增10期官方核验，没有新增第三方辅助记录，也未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 304期；`third_party_assisted_pending_official` 85期；`historical_record_imported_not_individually_rechecked` 1717期。
