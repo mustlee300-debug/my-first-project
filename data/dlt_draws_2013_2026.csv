@@ -243,12 +243,11 @@ issue,date,front,back,source,verification_status
 2014089,2014-08-02,02 08 12 29 30,07 12,https://yntc8.cn/news/2014080331278.html,official_verified
 2014090,2014-08-04,02 03 20 23 28,06 08,https://sport.hebei.gov.cn/ticaizhichuang/2014/0807/3049.html,official_verified
 2014091,2014-08-06,10 16 18 29 32,02 07,https://sports.sina.com.cn/l/2014-08-06/21337281275.shtml,third_party_assisted_pending_official
-2014092,2014-08-09,02 18 27 30 32,05 11,https://h5.wcssq.cn/detail/daletou/14092,official_verified
-2014093,2014-08-11,03 08 30 32 34,09 11,https://sports.sina.com.cn/l/2014-08-13/09197289698.shtml,official_verified
+2014092,2014-08-09,02 18 27 30 32,05 11,https://yntc8.cn/news/2014081131425.html,official_verified
+2014093,2014-08-11,03 08 30 32 34,09 11,https://yntc8.cn/news/2014081331491.html,official_verified
 2014094,2014-08-13,13 14 24 25 34,04 07,https://yntc8.cn/news/2014081331497.html,official_verified
 2014095,2014-08-16,06 22 30 31 34,05 06,https://www.js-lottery.com/xwzx/zdgz/cms/post-55454.html,official_verified
-2014096,2014-08-18,03 07 21 23 31,05 10,https://www.js-lottery.com/xwzx/zdgz/cms/post-55506.html,official_verified2014097,2014-08-20,03 15 20 21 23,07 09,https://yntc8.cn/news/2014082131651.html,official_verified
-2014098,2014-08-23,16 18 22 25 35,03 10,https://sports.sina.com.cn/l/2014-08-23/21317304600.shtml,third_party_assisted_pending_official
+2014096,2014-08-18,03 07 21 23 31,05 10,https://www.js-lottery.com/xwzx/zdgz/cms/post-55506.html,official_verified2014097,2014-08-20,03 15 20 21 23,07 09,https://yntc8.cn/news/2014082131651.html,official_verified2014098,2014-08-23,16 18 22 25 35,03 10,https://sports.sina.com.cn/l/2014-08-23/21317304600.shtml,third_party_assisted_pending_official
 2014099,2014-08-25,15 21 22 23 33,01 07,https://h5.wcssq.cn/detail/daletou/14099,third_party_assisted_pending_official
 2014100,2014-08-27,02 04 08 12 35,01 07,https://h5.wcssq.cn/detail/daletou/14100,third_party_assisted_pending_official
 2014101,2014-08-30,09 10 12 17 28,03 11,https://yntc8.cn/news/2014083131943.html,official_verified
@@ -497,8 +496,7 @@ issue,date,front,back,source,verification_status
 2016037,2016-04-02,03 05 13 24 34,03 05,https://h5.wcssq.cn/detail/daletou/16037,third_party_assisted_pending_official
 2016038,2016-04-04,03 07 09 15 33,05 12,https://www.js-lottery.com/xwzx/zdgz/cms/post-71302.html,official_verified
 2016039,2016-04-06,01 08 16 22 28,04 05,https://yntc8.cn/news/2016040744818.html,official_verified2016040,2016-04-09,20 22 29 30 35,01 06,https://h5.wcssq.cn/detail/daletou/16040,third_party_assisted_pending_official
-2016041,2016-04-11,12 23 24 27 34,03 06,https://www.js-lottery.com/xwzx/zdgz/cms/post-71425.html,official_verified
-2016042,2016-04-13,02 06 08 19 24,01 06,https://www.sport.gov.cn/n20001280/n20745751/n20767239/c21772394/content.html,official_verified
+2016041,2016-04-11,12 23 24 27 34,03 06,https://www.js-lottery.com/xwzx/zdgz/cms/post-71425.html,official_verified2016042,2016-04-13,02 06 08 19 24,01 06,https://www.sport.gov.cn/n20001280/n20745751/n20767239/c21772394/content.html,official_verified
 2016043,2016-04-16,01 09 16 33 34,09 12,https://caipiao.people.com.cn/n1/2016/0418/c373276-28283510.html,official_verified
 2016044,2016-04-18,01 06 10 20 31,05 11,https://yntc8.cn/news/2016041945063.html,official_verified
 2016045,2016-04-20,07 11 25 30 33,02 08,https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21200761/content.html,official_verified
@@ -747,8 +745,7 @@ issue,date,front,back,source,verification_status
 2017134,2017-11-15,07 18 19 32 34,02 10,https://yntc8.cn/news/2017111658236.html,official_verified
 2017135,2017-11-18,01 12 15 19 22,02 04,https://www.js-lottery.com/cms/post-80624.html,official_verified2017136,2017-11-20,01 11 20 21 22,03 04,https://sports.sina.com.cn/l/2017-11-20/doc-ifynwxum7536721.shtml,third_party_assisted_pending_official
 2017137,2017-11-22,01 20 22 28 29,05 07,https://caipiao.eastmoney.com/Result/History/dlt?page=28,third_party_assisted_pending_official
-2017138,2017-11-25,04 07 09 20 25,02 11,https://caipiao.eastmoney.com/Result/History/dlt?page=28,third_party_assisted_pending_official
-2017139,2017-11-27,02 06 19 25 32,09 12,https://yntc8.cn/news/2017112858526.html,official_verified
+2017138,2017-11-25,04 07 09 20 25,02 11,https://caipiao.eastmoney.com/Result/History/dlt?page=28,third_party_assisted_pending_official2017139,2017-11-27,02 06 19 25 32,09 12,https://yntc8.cn/news/2017112858526.html,official_verified
 2017140,2017-11-29,10 16 25 26 29,01 05,https://caipiao.eastmoney.com/Result/History/dlt?page=28,third_party_assisted_pending_official
 2017141,2017-12-02,02 08 21 22 29,03 05,https://www.js-lottery.com/cms/post-80865.html,official_verified
 2017142,2017-12-04,01 05 16 19 28,02 10,https://www.00038.cn/kjh/dlt/2017142.htm,third_party_assisted_pending_official
@@ -997,8 +994,7 @@ issue,date,front,back,source,verification_status
 2019078,2019-07-08,05 10 21 26 30,01 07,https://pdf.sporttery.cn/33800/19078/19078.pdf,historical_record_imported_not_individually_rechecked2019079,2019-07-10,10 13 16 28 35,04 05,https://pdf.sporttery.cn/33800/19079/19079.pdf,historical_record_imported_not_individually_rechecked
 2019080,2019-07-13,05 13 18 19 24,02 07,https://pdf.sporttery.cn/33800/19080/19080.pdf,historical_record_imported_not_individually_rechecked
 2019081,2019-07-15,06 24 26 30 33,02 07,https://pdf.sporttery.cn/33800/19081/19081.pdf,historical_record_imported_not_individually_rechecked
-2019082,2019-07-17,06 18 20 21 31,03 04,https://pdf.sporttery.cn/33800/19082/19082.pdf,historical_record_imported_not_individually_rechecked
-2019083,2019-07-20,17 24 26 28 32,07 09,https://pdf.sporttery.cn/33800/19083/19083.pdf,historical_record_imported_not_individually_rechecked
+2019082,2019-07-17,06 18 20 21 31,03 04,https://pdf.sporttery.cn/33800/19082/19082.pdf,historical_record_imported_not_individually_rechecked2019083,2019-07-20,17 24 26 28 32,07 09,https://pdf.sporttery.cn/33800/19083/19083.pdf,historical_record_imported_not_individually_rechecked
 2019084,2019-07-22,12 23 25 34 35,01 07,https://pdf.sporttery.cn/33800/19084/19084.pdf,historical_record_imported_not_individually_rechecked
 2019085,2019-07-24,04 05 06 15 26,08 11,https://pdf.sporttery.cn/33800/19085/19085.pdf,historical_record_imported_not_individually_rechecked
 2019086,2019-07-27,05 15 16 28 31,02 07,https://pdf.sporttery.cn/33800/19086/19086.pdf,historical_record_imported_not_individually_rechecked
@@ -1247,8 +1243,7 @@ issue,date,front,back,source,verification_status
 2021046,2021-04-26,06 08 12 14 18,06 08,https://pdf.sporttery.cn/33800/21046/21046.pdf,historical_record_imported_not_individually_rechecked
 2021047,2021-04-28,01 06 09 25 33,04 08,https://pdf.sporttery.cn/33800/21047/21047.pdf,historical_record_imported_not_individually_rechecked
 2021048,2021-05-01,04 07 17 21 27,10 12,https://pdf.sporttery.cn/33800/21048/21048.pdf,historical_record_imported_not_individually_rechecked
-2021049,2021-05-03,01 10 22 23 25,02 12,https://pdf.sporttery.cn/33800/21049/21049.pdf,historical_record_imported_not_individually_rechecked
-2021050,2021-05-05,09 22 32 33 35,05 10,https://pdf.sporttery.cn/33800/21050/21050.pdf,historical_record_imported_not_individually_rechecked
+2021049,2021-05-03,01 10 22 23 25,02 12,https://pdf.sporttery.cn/33800/21049/21049.pdf,historical_record_imported_not_individually_rechecked2021050,2021-05-05,09 22 32 33 35,05 10,https://pdf.sporttery.cn/33800/21050/21050.pdf,historical_record_imported_not_individually_rechecked
 2021051,2021-05-08,01 04 14 16 19,03 04,https://pdf.sporttery.cn/33800/21051/21051.pdf,historical_record_imported_not_individually_rechecked
 2021052,2021-05-10,02 11 13 14 30,09 12,https://pdf.sporttery.cn/33800/21052/21052.pdf,historical_record_imported_not_individually_rechecked
 2021053,2021-05-12,03 06 15 17 35,07 11,https://pdf.sporttery.cn/33800/21053/21053.pdf,historical_record_imported_not_individually_rechecked
@@ -1497,8 +1492,7 @@ issue,date,front,back,source,verification_status
 2022147,2022-12-24,04 12 22 28 30,09 11,https://pdf.sporttery.cn/33800/22147/22147.pdf,historical_record_imported_not_individually_rechecked
 2022148,2022-12-26,04 05 06 26 27,07 12,https://pdf.sporttery.cn/33800/22148/22148.pdf,historical_record_imported_not_individually_rechecked
 2022149,2022-12-28,15 19 22 26 28,02 07,https://pdf.sporttery.cn/33800/22149/22149.pdf,historical_record_imported_not_individually_rechecked
-2022150,2022-12-31,06 07 26 29 30,03 12,https://pdf.sporttery.cn/33800/22150/22150.pdf,historical_record_imported_not_individually_rechecked
-2023001,2023-01-02,18 19 24 27 34,11 12,https://pdf.sporttery.cn/33800/23001/23001.pdf,historical_record_imported_not_individually_rechecked
+2022150,2022-12-31,06 07 26 29 30,03 12,https://pdf.sporttery.cn/33800/22150/22150.pdf,historical_record_imported_not_individually_rechecked2023001,2023-01-02,18 19 24 27 34,11 12,https://pdf.sporttery.cn/33800/23001/23001.pdf,historical_record_imported_not_individually_rechecked
 2023002,2023-01-04,11 14 21 26 27,02 07,https://pdf.sporttery.cn/33800/23002/23002.pdf,historical_record_imported_not_individually_rechecked
 2023003,2023-01-07,05 06 14 21 22,02 09,https://pdf.sporttery.cn/33800/23003/23003.pdf,historical_record_imported_not_individually_rechecked
 2023004,2023-01-09,04 13 15 20 22,04 08,https://pdf.sporttery.cn/33800/23004/23004.pdf,historical_record_imported_not_individually_rechecked
@@ -1747,8 +1741,7 @@ issue,date,front,back,source,verification_status
 2024098,2024-08-24,03 10 15 19 29,09 10,https://pdf.sporttery.cn/33800/24098/24098.pdf,historical_record_imported_not_individually_rechecked
 2024099,2024-08-26,04 10 24 31 35,05 08,https://pdf.sporttery.cn/33800/24099/24099.pdf,historical_record_imported_not_individually_rechecked
 2024100,2024-08-28,02 12 19 22 32,05 11,https://pdf.sporttery.cn/33800/24100/24100.pdf,historical_record_imported_not_individually_rechecked
-2024101,2024-08-31,16 19 22 27 35,06 10,https://pdf.sporttery.cn/33800/24101/24101.pdf,historical_record_imported_not_individually_rechecked
-2024102,2024-09-02,01 05 09 14 20,05 11,https://pdf.sporttery.cn/33800/24102/24102.pdf,historical_record_imported_not_individually_rechecked
+2024101,2024-08-31,16 19 22 27 35,06 10,https://pdf.sporttery.cn/33800/24101/24101.pdf,historical_record_imported_not_individually_rechecked2024102,2024-09-02,01 05 09 14 20,05 11,https://pdf.sporttery.cn/33800/24102/24102.pdf,historical_record_imported_not_individually_rechecked
 2024103,2024-09-04,19 21 29 32 33,06 08,https://pdf.sporttery.cn/33800/24103/24103.pdf,historical_record_imported_not_individually_rechecked
 2024104,2024-09-07,01 04 09 13 17,06 09,https://pdf.sporttery.cn/33800/24104/24104.pdf,historical_record_imported_not_individually_rechecked
 2024105,2024-09-09,14 20 21 28 32,09 11,https://pdf.sporttery.cn/33800/24105/24105.pdf,historical_record_imported_not_individually_rechecked
@@ -1997,8 +1990,7 @@ issue,date,front,back,source,verification_status
 2026047,2026-05-02,09 20 21 23 28,06 11,https://pdf.sporttery.cn/33800/26047/26047.pdf,historical_record_imported_not_individually_rechecked
 2026048,2026-05-04,11 17 20 23 35,01 10,https://pdf.sporttery.cn/33800/26048/26048.pdf,historical_record_imported_not_individually_rechecked
 2026049,2026-05-06,01 06 14 15 17,02 03,https://pdf.sporttery.cn/33800/26049/26049.pdf,historical_record_imported_not_individually_rechecked
-2026050,2026-05-09,06 10 14 23 33,08 10,https://pdf.sporttery.cn/33800/26050/26050.pdf,historical_record_imported_not_individually_rechecked
-2026051,2026-05-11,13 18 28 32 33,02 11,https://pdf.sporttery.cn/33800/26051/26051.pdf,historical_record_imported_not_individually_rechecked
+2026050,2026-05-09,06 10 14 23 33,08 10,https://pdf.sporttery.cn/33800/26050/26050.pdf,historical_record_imported_not_individually_rechecked2026051,2026-05-11,13 18 28 32 33,02 11,https://pdf.sporttery.cn/33800/26051/26051.pdf,historical_record_imported_not_individually_rechecked
 2026052,2026-05-13,02 03 20 28 33,02 12,https://pdf.sporttery.cn/33800/26052/26052.pdf,historical_record_imported_not_individually_rechecked
 2026053,2026-05-16,02 09 14 20 31,05 09,https://pdf.sporttery.cn/33800/26053/26053.pdf,historical_record_imported_not_individually_rechecked
 2026054,2026-05-18,02 06 14 22 24,08 11,https://pdf.sporttery.cn/33800/26054/26054.pdf,historical_record_imported_not_individually_rechecked
