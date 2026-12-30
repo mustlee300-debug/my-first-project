@@ -1602,3 +1602,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 ### 全库累计统计（2013—2026）
 全库2106期：`official_verified` 488期；`third_party_assisted_pending_official` 138期；`historical_record_imported_not_individually_rechecked` 1480期。
+
+
+## 2017年度批量核验：第17001—17010期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批4期找到体彩官方完整号码公告并与CSV一致，升级为 `official_verified`；另6期目前仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级4期
+- 2017001（2017-01-02）：07 09 20 31 33 + 08 10。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-75274.html
+- 2017003（2017-01-07）：03 05 06 13 22 + 09 12。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-75350.html
+- 2017004（2017-01-09）：05 08 11 28 31 + 06 07。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21187283/content.html
+- 2017005（2017-01-11）：05 09 20 26 35 + 02 11。浙江体育彩票网开奖公告（浙江日报PDF）：https://www.ttb0571.com/Img/2017/1/p201701130d80c9cd5aa5472ca5b17c9e9f840c93.pdf#page=1
+
+### 第三方辅助核对并更新6期
+- 2017002（2017-01-04）：07 12 14 31 34 + 09 11。彩之家转载中国体彩网来源：https://www.cpzj.com/dlt/news/41951.html
+- 2017006（2017-01-14）：04 06 23 32 33 + 05 06。彩之家转载中国体彩网来源：https://www.cpzj.com/dlt/news/41926.html
+- 2017007（2017-01-16）：08 11 17 25 27 + 02 04。彩宝网历史开奖页：https://www.8200.cn/kjh/dlt/2017007.htm
+- 2017008（2017-01-18）：03 04 09 25 32 + 02 04。彩之家转载中国体彩网来源：https://www.cpzj.com/dlt/news/41918.html
+- 2017009（2017-01-21）：05 06 08 12 22 + 03 04。趣味网历史开奖归档：https://www.qwyd.net/caipiao/daletou/index19.html
+- 2017010（2017-01-23）：04 10 13 18 35 + 01 02。趣味网历史开奖归档：https://www.qwyd.net/caipiao/daletou/index19.html
+
+以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 492期；`third_party_assisted_pending_official` 144期；`historical_record_imported_not_individually_rechecked` 1470期。
