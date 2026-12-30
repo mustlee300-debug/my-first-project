@@ -1924,3 +1924,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 570期；`third_party_assisted_pending_official` 196期；`historical_record_imported_not_individually_rechecked` 1340期。
+
+
+## 2017年度批量核验：第17141—17150期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批6期找到江苏体彩完整号码公告并与CSV一致，升级为 `official_verified`；另4期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级6期
+- 2017141（2017-12-02）：02 08 21 22 29 + 03 05。江苏体彩网：https://www.js-lottery.com/cms/post-80865.html
+- 2017143（2017-12-06）：06 09 24 29 32 + 02 07。江苏体彩网：https://www.js-lottery.com/cms/post-80915.html
+- 2017145（2017-12-11）：04 07 17 18 19 + 03 10。江苏体彩网：https://www.js-lottery.com/cms/post-80978.html
+- 2017147（2017-12-16）：05 16 17 25 34 + 01 11。江苏体彩网：https://www.js-lottery.com/cms/post-81050.html
+- 2017149（2017-12-20）：10 18 19 25 26 + 04 12。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-81107.html
+- 2017150（2017-12-23）：03 06 10 13 18 + 09 11。江苏体彩网：https://www.js-lottery.com/cms/post-81132.html
+
+### 第三方辅助核对并更新4期
+- 2017142（2017-12-04）：01 05 16 19 28 + 02 10。彩宝网历史开奖页：https://www.00038.cn/kjh/dlt/2017142.htm
+- 2017144（2017-12-09）：03 21 23 29 32 + 10 11。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17144
+- 2017146（2017-12-13）：01 05 11 14 35 + 09 10。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17146
+- 2017148（2017-12-18）：19 27 31 32 35 + 11 12。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17148
+
+以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 576期；`third_party_assisted_pending_official` 200期；`historical_record_imported_not_individually_rechecked` 1330期。
