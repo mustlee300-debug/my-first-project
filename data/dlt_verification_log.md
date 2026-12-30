@@ -1579,3 +1579,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 485期；`third_party_assisted_pending_official` 137期；`historical_record_imported_not_individually_rechecked` 1484期。
+
+
+## 2016年度收官核验：第16151—16154期（2026-12-30）
+
+2016年度最后4期逐期比对开奖日期、前区5码及后区2码。本批3期找到体彩官方完整号码公告并与CSV一致，升级为 `official_verified`；16153期本批仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级3期
+- 2016151（2016-12-24）：04 07 11 14 21 + 05 12。江苏体彩网：https://www.js-lottery.com/xwzx/zdgz/cms/post-75139.html
+- 2016152（2016-12-26）：08 17 22 24 30 + 05 11。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21187557/content.html
+- 2016154（2016-12-31）：06 16 17 21 29 + 04 06。浙江体育彩票网开奖公告（浙江日报PDF）：https://www.ttb0571.com/Img/2017/1/p2017010382efe95e489743e1a4bc2471e3857a50.pdf#page=1
+
+### 第三方辅助核对并更新1期
+- 2016153（2016-12-28）：13 18 25 29 35 + 03 11。彩之家历史开奖报道（标注来源中国体彩网）：https://www.cpzj.com/dlt/news/42394.html
+
+16153期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增3期官方核验、1期第三方辅助待官方确认；未修改开奖日期或号码。
+
+### 2016年度核验结项
+2016年共154期（16001—16154）。全年度逐期完成状态核对，官方来源已核验、第三方辅助待官方确认、未逐期复核三类状态保持区分。年度具体分布以CSV按年份和状态汇总为准。
+
+### 全库累计统计（2013—2026）
+全库2106期：`official_verified` 488期；`third_party_assisted_pending_official` 138期；`historical_record_imported_not_individually_rechecked` 1480期。
