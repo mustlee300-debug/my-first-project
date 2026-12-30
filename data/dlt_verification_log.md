@@ -580,3 +580,18 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2013121（2013-10-16）：03 18 19 20 24 + 03 12。东方财富与旺彩历史记录相互印证。
 
 至此，2013年度153期均已完成至少一轮可追溯的记录核对：114期为官方来源完整核验；39期已有第三方辅助证据但仍待官方完整凭证。没有因未找到官方材料而将第三方记录升级为官方状态。
+
+
+## 2014年度官方逐期核验启动：14010—14017期
+
+2013年度首轮覆盖完成后，开始2014年度。江苏体彩网官方站点提供连续8期完整开奖报道；逐期核对期号、开奖日期及前区5码、后区2码，均与CSV原始记录完全一致，故升级为 `official_verified`：
+- 2014010（2014-01-22）：05 10 20 26 27 + 01 03。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-52047.html
+- 2014011（2014-01-25）：04 06 14 24 35 + 07 12。https://www.js-lottery.com/xwzx/zdgz/cms/post-52108.html
+- 2014012（2014-01-27）：09 20 21 23 29 + 05 07。https://www.js-lottery.com/xwzx/zdgz/cms/post-52184.html
+- 2014013（2014-01-29）：10 11 13 22 28 + 04 12。https://www.js-lottery.com/xwzx/zdgz/cms/post-52207.html
+- 2014014（2014-02-08）：01 09 11 27 29 + 03 11。https://www.js-lottery.com/xwzx/zdgz/cms/post-52250.html
+- 2014015（2014-02-10）：04 06 18 20 30 + 05 07。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-52283.html
+- 2014016（2014-02-12）：04 06 13 24 34 + 04 09。https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-52321.html
+- 2014017（2014-02-15）：05 10 11 23 34 + 01 10。https://www.js-lottery.com/xwzx/zdgz/cms/post-52379.html
+
+每一期均完成日期及7个号码逐字段一致性检查。官方来源链接已写入CSV。
