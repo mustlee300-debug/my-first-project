@@ -1786,3 +1786,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上4期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增6期官方核验、4期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 532期；`third_party_assisted_pending_official` 174期；`historical_record_imported_not_individually_rechecked` 1400期。
+
+
+## 2017年度批量核验：第17081—17090期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批4期找到云南体彩或江苏体彩完整号码公告并与CSV一致，升级为 `official_verified`；另6期仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级4期
+- 2017082（2017-07-17）：05 13 20 21 25 + 08 09。云南体彩网：https://yntc8.cn/news/2017071855186.html
+- 2017083（2017-07-19）：02 05 14 22 34 + 03 09。云南体彩网：https://yntc8.cn/news/2017072055224.html
+- 2017086（2017-07-26）：12 15 18 22 31 + 01 08。云南体彩网：https://yntc8.cn/news/2017072755388.html
+- 2017088（2017-07-31）：05 28 31 34 35 + 08 09。江苏体彩网：https://www.js-lottery.com/cms/post-78689.html
+
+### 第三方辅助核对并更新6期
+- 2017081（2017-07-15）：02 12 15 20 34 + 01 06。彩宝网历史开奖页：https://www.8200.cn/kjh/dlt/2017081.htm
+- 2017084（2017-07-22）：06 11 14 21 31 + 09 12。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17084
+- 2017085（2017-07-24）：09 13 14 25 30 + 02 05。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17085
+- 2017087（2017-07-29）：03 14 21 29 35 + 02 06。彩宝网历史开奖页：https://www.8200.cn/kjh/dlt/2017087.htm
+- 2017089（2017-08-02）：03 05 06 15 18 + 03 10。唯彩看球历史开奖页：https://www.vipc.cn/result/dlt/17089
+- 2017090（2017-08-05）：03 06 15 22 35 + 09 11。旺彩历史开奖页：https://h5.wcssq.cn/detail/daletou/17090
+
+以上6期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增4期官方核验、6期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 536期；`third_party_assisted_pending_official` 180期；`historical_record_imported_not_individually_rechecked` 1390期。
