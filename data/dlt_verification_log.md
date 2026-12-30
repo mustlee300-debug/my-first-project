@@ -218,3 +218,13 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2013139（2013-11-27）：05 06 18 20 31 + 06 07。官方来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-50938.html
 
 本批新增官方核验8期。其余期次维持原状态。
+
+## 2013年度追加核验记录（本轮）
+
+- 2013050：2013-05-04；前区 14 22 30 32 33；后区 07 08。
+- 官方来源：江苏体彩网《大乐透连续3期爆头奖 奖池仍高达1.8亿》：https://www.js-lottery.com/xwzx/zdgz/cms/post-47602.html。文章明确列出第13050期开奖及完整号码。
+- 核对结果：与CSV原始日期、前区、后区完全一致，状态更新为 `official_verified`。
+- 本轮全库统计：2106期；`official_verified` 45期；`third_party_assisted_pending_official` 15期；`historical_record_imported_not_individually_rechecked` 2046期。
+- 年度统计：2013年 41/153；2014年 0/154；2015年 3/153；2016—2025年 0期已官方核验；2026年 1/149。
+- 本轮另尝试按2013年130段期号检索江苏体彩网文章，未获得可用于批量确认的新结果；未将搜索不到的期次提升状态。
+
