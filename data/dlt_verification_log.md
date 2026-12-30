@@ -178,3 +178,17 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2013014：2013-02-02，前区05 08 25 29 31，后区02 04。江苏省体育彩票管理中心官方站点文章列出期号、日期及开奖号码：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-46125.html
 - 2013021：2013-02-25，前区23 24 28 30 33，后区01 11。云南省体育彩票管理中心官方站点文章列出第13021期开奖号码：https://yntc8.cn/news/2013022620865.html。该文页面注明“来源：本站整理”，故保留原文来源说明，不将其描述为中央开奖公告。
 - 本批新增官方站点内容核验2期；其余记录不变。
+
+
+## 2013年度批次复核：2013年3月至7月新增6期（2026-12-30）
+
+本批依据江苏体彩网官方文章核对以下6期，期号、日期、前区5码及后区2码均与CSV原始记录逐字段一致：
+
+- 2013029（2013-03-16）：05 07 17 25 26 + 04 10。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-46575.html
+- 2013031（2013-03-20）：12 17 18 26 32 + 10 11。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-46683.html
+- 2013032（2013-03-23）：12 27 28 33 35 + 01 08。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-46729.html
+- 2013033（2013-03-25）：12 18 22 28 31 + 01 11。官方来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-46780.html
+- 2013035（2013-03-30）：05 14 28 32 34 + 07 08。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-46907.html
+- 2013075（2013-07-01）：01 11 13 19 35 + 07 08。官方来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-48460.html
+
+本批新增官方核验6期。以上均为江苏体彩网官方站点文章；未找到完整号码的期次仍保持待核验。
