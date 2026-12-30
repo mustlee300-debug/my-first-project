@@ -346,3 +346,9 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 本轮CSV更新后：全库官方核验77/2106期；第三方辅助待官方复核22期；导入但未逐期复核2007期。2013年官方核验73/153期。
 
+## 2013-12-30 追加核验
+- 2013047（2013-04-27）：前区 12 20 28 30 35；后区 03 11。
+- 官方来源：云南省体育彩票管理中心，https://www.yntc8.cn/news/2013042822221.html 。文章正文明确列出期号及完整号码；与CSV日期、前后区号码逐字段一致，升级为 official_verified。
+- 本次新增官方核验：1期。其他检索到的第三方/媒体记录不升级官方状态。
+- 全库回读统计：2106期；official_verified 78期；third_party_assisted_pending_official 22期；historical_record_imported_not_individually_rechecked 2006期。
+
