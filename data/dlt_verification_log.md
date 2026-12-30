@@ -683,3 +683,28 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2014060（2014-05-26）：12 22 29 30 34 + 05 11。现有可读证据为第三方历史开奖表：https://www.9011.com.cn/lottery/dlt/trend?omit=1&period=2000&view=history，标记第三方辅助待官方确认。
 
 本批新增6期官方核验、4期第三方辅助待官方确认。官方站点文章均含对应完整开奖号码，日期与CSV原始记录一致；第三方状态未升级。CSV已提交，等待回读核验。
+
+
+## 2014年度批量核验：第14061—14070期（2026-12-30）
+
+逐期将期号、开奖日期、前区5码及后区2码与CSV原始记录比对。官方来源必须完整支持开奖号码，不能仅凭报道提及某期或部分号码升级。
+
+### 官方来源完整核验并升级8期
+- 2014062（2014-05-31）：04 07 17 24 25 + 02 04。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-54151.html
+- 2014063（2014-06-02）：11 17 21 23 34 + 03 04。云南体彩网：https://yntc8.cn/news/2014060430188.html
+- 2014065（2014-06-07）：07 12 19 31 33 + 07 12。云南体彩网：https://yntc8.cn/news/2014060830266.html
+- 2014066（2014-06-09）：08 14 16 20 31 + 03 11。云南体彩网：https://yntc8.cn/news/2014061030304.html
+- 2014067（2014-06-11）：03 18 23 24 31 + 03 07。云南体彩网：https://yntc8.cn/news/2014061230329.html
+- 2014068（2014-06-14）：05 15 24 29 35 + 05 06。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-54879.html
+- 2014069（2014-06-16）：16 22 27 29 31 + 02 09。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-54445.html
+- 2014070（2014-06-18）：01 02 07 10 32 + 04 12。云南体彩网：https://yntc8.cn/news/2014061930469.html
+
+以上8期官方站点正文均列出对应完整开奖号码，开奖日期与CSV一致，状态升级为 `official_verified`。
+
+### 第三方辅助核对并更新2期
+- 2014061（2014-05-28）：04 11 17 20 29 + 06 10。新浪历史开奖报道列出完整号码：https://sports.sina.com.cn/l/2014-05-28/21237185918.shtml
+- 2014064（2014-06-04）：08 15 33 34 35 + 01 08。旺彩历史开奖页列出完整号码：https://h5.wcssq.cn/detail/daletou/14064
+
+以上2期号码和日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方开奖凭证，故仅标记为 `third_party_assisted_pending_official`。官方年度回顾虽提及14064期的三连号，但不足以单独证明整组号码，因此不将其升级为官方核验。
+
+本批共新增8期官方核验、2期第三方辅助待官方确认；未修改任何原始开奖日期或号码。更新后全库2106期：`official_verified` 169期；`third_party_assisted_pending_official` 69期；`historical_record_imported_not_individually_rechecked` 1868期。2014年度累计官方核验51期、第三方辅助15期、未逐期复核88期。
