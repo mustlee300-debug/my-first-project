@@ -427,3 +427,8 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 2013147：本轮重新检索到省级体彩官方公告并复核号码一致；该期此前已标记 official_verified，不重复计入新增。
 - 2013151：本轮重新检索到省级体彩官方公告并复核号码一致；该期此前已标记 official_verified，不重复计入新增。
 - 本批新增官方核验5期，复查已核验2期；未找到完整官方公告的期次维持原状态。
+
+
+## 2013年度追加官方来源核验（13148期）
+- 2013148（2013-12-18）：云南省体彩中心网站报道明确列出前区02 05 09 29 32、后区03 07，与仓库日期及号码逐字段一致。来源：https://yntc8.cn/news/2013121926864.html。
+- 新增升级为 official_verified。
