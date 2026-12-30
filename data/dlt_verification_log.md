@@ -432,3 +432,7 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 ## 2013年度追加官方来源核验（13148期）
 - 2013148（2013-12-18）：云南省体彩中心网站报道明确列出前区02 05 09 29 32、后区03 07，与仓库日期及号码逐字段一致。来源：https://yntc8.cn/news/2013121926864.html。
 - 新增升级为 official_verified。
+
+
+## 13140期状态审慎修正
+- 2013140：对应江苏体彩网页本轮无法读取正文，当前未能独立确认该公告确实列出本期完整号码，因此撤销本轮误升级，恢复为 historical_record_imported_not_individually_rechecked；保留官方PDF原始链接作为待读取线索。后续取得可读官方正文后再升级。
