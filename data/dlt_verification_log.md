@@ -1192,3 +1192,26 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 15131期完整号码及开奖日期与CSV一致，但本批未找到可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
 本批新增9期官方核验、1期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 365期；`third_party_assisted_pending_official` 94期；`historical_record_imported_not_individually_rechecked` 1647期。
+
+
+## 2015年度批量核验：第15141—15150期（2026-12-30）
+
+逐期比对开奖日期、前区5码及后区2码。本批8期找到国家体育总局/中国体彩网或省级体彩官方完整号码公告并与CSV一致，升级为 `official_verified`；15146、15147期目前仅找到第三方完整记录，保留待官方确认。
+
+### 官方来源完整核验并升级8期
+- 2015141（2015-12-02）：02 04 15 19 31 + 02 03。云南体彩网：https://yntc8.cn/news/2015120342162.html
+- 2015142（2015-12-05）：12 14 22 26 30 + 03 06。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21208081/content.html
+- 2015143（2015-12-07）：09 20 31 33 35 + 10 11。国家体育总局转载中国体彩网来源：https://www.sport.gov.cn/n20001280/n20745751/n20767297/c21208056/content.html
+- 2015144（2015-12-09）：01 09 24 26 29 + 06 11。云南体彩网：https://yntc8.cn/news/2015121442410.html
+- 2015145（2015-12-12）：06 07 20 29 32 + 11 12。云南体彩网：https://yntc8.cn/news/2015121442399.html
+- 2015148（2015-12-19）：08 11 27 31 33 + 08 09。云南体彩网：https://yntc8.cn/news/2015122142560.html
+- 2015149（2015-12-21）：04 06 10 12 28 + 02 08。云南体彩网：https://yntc8.cn/news/2015122242586.html
+- 2015150（2015-12-23）：04 13 18 25 33 + 03 07。云南体彩网：https://yntc8.cn/news/2015122442619.html
+
+### 第三方辅助核对并更新2期
+- 2015146（2015-12-14）：04 15 19 27 31 + 04 11。新浪体育历史开奖报道：https://sports.sina.com.cn/l/2015-12-14/doc-ifxmpnqf9756681.shtml
+- 2015147（2015-12-16）：01 02 13 18 19 + 08 10。东方财富网历史开奖页：https://caipiao.eastmoney.com/Result/Category/dlt?id=15147&type=dlt
+
+以上2期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
+
+本批新增8期官方核验、2期第三方辅助待官方确认；未修改开奖日期或号码。更新后全库2106期：`official_verified` 373期；`third_party_assisted_pending_official` 96期；`historical_record_imported_not_individually_rechecked` 1637期。
