@@ -708,3 +708,21 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 以上2期号码和日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方开奖凭证，故仅标记为 `third_party_assisted_pending_official`。官方年度回顾虽提及14064期的三连号，但不足以单独证明整组号码，因此不将其升级为官方核验。
 
 本批共新增8期官方核验、2期第三方辅助待官方确认；未修改任何原始开奖日期或号码。更新后全库2106期：`official_verified` 169期；`third_party_assisted_pending_official` 69期；`historical_record_imported_not_individually_rechecked` 1868期。2014年度累计官方核验51期、第三方辅助15期、未逐期复核88期。
+
+
+## 2014年度批量核验：第14071—14080期（2026-12-30）
+
+本批逐期比对开奖日期、前区5码及后区2码。10期均找到体彩官方站点的完整开奖号码公告，全部与CSV原始记录一致，升级为 `official_verified`：
+
+- 2014071（2014-06-21）：04 14 15 22 23 + 01 07。云南体彩网：https://yntc8.cn/news/2014062230512.html
+- 2014072（2014-06-23）：17 19 22 24 30 + 02 09。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-54604.html
+- 2014073（2014-06-25）：04 05 07 13 35 + 05 06。云南体彩网：https://yntc8.cn/news/2014062630585.html
+- 2014074（2014-06-28）：06 11 22 27 30 + 05 11。云南体彩网：https://yntc8.cn/news/2014063030664.html
+- 2014075（2014-06-30）：05 07 29 32 35 + 04 10。云南体彩网：https://yntc8.cn/news/2014070130686.html
+- 2014076（2014-07-02）：05 10 19 31 32 + 09 10。云南体彩网：https://yntc8.cn/news/2014070430730.html
+- 2014077（2014-07-05）：09 16 26 31 32 + 01 05。云南体彩网：https://yntc8.cn/news/2014070730769.html
+- 2014078（2014-07-07）：10 15 16 22 28 + 04 05。云南体彩网：https://yntc8.cn/news/2014070830790.html
+- 2014079（2014-07-09）：09 10 20 31 32 + 06 10。江苏体彩网：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-54890.html
+- 2014080（2014-07-12）：17 20 23 25 27 + 03 10。云南体彩网：https://yntc8.cn/news/2014071430871.html
+
+本批新增10期官方核验，未新增第三方辅助记录，也未修改开奖日期或号码。更新后全库2106期：`official_verified` 179期；`third_party_assisted_pending_official` 69期；`historical_record_imported_not_individually_rechecked` 1858期。2014年度累计官方核验61期、第三方辅助15期、未逐期复核78期。
