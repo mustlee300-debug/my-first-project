@@ -507,3 +507,13 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 - 13051及若干期次仍只找到官方PDF路径线索。当前读取通道打开 `pdf.sporttery.cn` 对应PDF均返回不可访问，无法检查PDF正文；不把URL存在等同于已核验。
 
 本轮没有找到可将新的待核验期次安全升级为 `official_verified` 的完整、可读官方号码凭证，因此CSV保持不变。第三方页面只用于定位与交叉比对，不冒充官方来源。后续继续按年度推进，并优先寻找可直接读取的官方开奖公告正文或官方数据接口响应。
+
+
+## 2013年度官方开奖报道新增核验（13099、13100、13107期）
+
+本批通过江苏体彩网官方站点可读取的完整开奖报道，逐字段对照期号、开奖日期及前区5个号码、后区2个号码，CSV中原始记录完全一致，故将3期状态由 `historical_record_imported_not_individually_rechecked` 升级为 `official_verified`：
+- 2013099（2013-08-26）：04 11 28 30 33 + 05 12。江苏体彩网报道明确写出第13099期完整开奖号码。来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-49395.html
+- 2013100（2013-08-28）：09 12 24 26 30 + 05 09。江苏体彩网报道明确写出第13100期完整开奖号码。来源：https://www.js-lottery.com/wfzq/dlt/xwzx/cms/post-49463.html
+- 2013107（2013-09-14）：07 13 14 18 25 + 05 12。江苏体彩网报道明确写出第13107期完整开奖号码。来源：https://www.js-lottery.com/xwzx/zdgz/cms/post-49730.html
+
+以上3期均完成期号、日期、7个号码逐字段比对；CSV已同步增加官方公告链接并更新状态。本批不将第三方转载或仅有PDF链接的记录升级为官方核验。
