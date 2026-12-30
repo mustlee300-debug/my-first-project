@@ -1364,4 +1364,4 @@ https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85
 
 16058期完整号码及开奖日期与CSV一致，但本批未取得可读取且完整列出7个号码的体彩官方凭证，故仅标记为 `third_party_assisted_pending_official`。
 
-本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 438期；`third_party_assisted_pending_official` 102期；`historical_record_imported_not_individually_rechecked` 1566期。
+本批新增9期官方核验、1期第三方辅助待官方确认；未修改原始开奖日期或号码。更新后全库2106期：`official_verified` 430期；`third_party_assisted_pending_official` 102期；`historical_record_imported_not_individually_rechecked` 1574期。
